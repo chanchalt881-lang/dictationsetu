@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meri History — DictationSetu</title>
+<meta name="description" content="Tumhare pichhle dictation attempts, accuracy aur speed ki history.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span data-brand>DictationSetu</span></a>
+    <nav class="main">
+      <a href="index.html#exams">Exams</a>
+      <a href="library.html">Library</a>
+      <a href="history.html">Meri History</a>
+      <a href="index.html#pricing">Premium</a>
+      <a class="cta" href="practice.html">Practice</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="practice-head">
+    <h1>Meri History</h1>
+    <p>Har practice attempt yahan save hota hai, taaki tum apni accuracy aur speed ka sudhaar dekh sako.</p>
+    <p class="note" style="margin-top:8px;">History abhi is browser me save hoti hai; login ke saath har device par milegi (jald aa raha hai).</p>
+  </div>
+
+  <section class="panel" id="summaryPanel">
+    <h2>Tumhara Summary</h2>
+    <div class="result-stats" id="summaryStats"></div>
+  </section>
+
+  <section class="panel">
+    <div class="timer-row" style="margin-top:0;">
+      <h2 style="margin:0;">Pichhle Attempts</h2>
+      <button type="button" class="btn small" id="clearBtn" style="background:#fff;border:1.5px solid var(--line);color:var(--bad);">History Saaf Karo</button>
+    </div>
+    <div id="historyList"></div>
+    <p class="note hidden" id="historyEmpty">Abhi koi attempt save nahi hai. <a href="library.html">Library se dictation chuno</a> aur pehli practice karo — result yahan dikhega.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <div class="logo"><span data-brand>DictationSetu</span></div>
+      <p data-brand-tagline>Steno Dictation Practice</p>
+    </div>
+    <div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+    <p class="fine">© <span id="year"></span> <span data-brand>DictationSetu</span>. Saara dictation matter original hai. Ye site kisi sarkari sanstha se judi hui nahi hai.</p>
+  </div>
+</footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/history.js"></script>
+<script src="assets/history-page.js"></script>
+</body>
+</html>

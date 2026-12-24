@@ -4,6 +4,15 @@
 
   var dictations = window.DICTATIONS || [];
   var selected = dictations[0] || null;
+
+  /* Library se aane par ?d=<id> wali dictation pehle se chuni hui milegi */
+  try {
+    var wanted = new URLSearchParams(window.location.search).get("d");
+    if (wanted) {
+      var found = dictations.filter(function (d) { return d.id === wanted; })[0];
+      if (found) selected = found;
+    }
+  } catch (e) { /* purana browser — pehli dictation default rahegi */ }
   var targetWpm = 100;
   var voice = "female"; /* "female" (Mahila) ya "male" (Purush) */
 
@@ -162,6 +171,25 @@
     }).join(" ");
     document.getElementById("review").innerHTML = html;
 
+    /* Attempt history me save karo (browser localStorage) */
+    if (window.StenoHistory) {
+      window.StenoHistory.save({
+        ts: Date.now(),
+        dictationId: selected.id,
+        title: selected.title,
+        language: selected.language,
+        voice: voice,
+        speedWpm: targetWpm,
+        accuracy: r.accuracy,
+        typingWpm: wpm,
+        omissions: r.omissions,
+        additions: r.additions,
+        spelling: r.spelling,
+        correct: r.correct,
+        originalWords: r.originalWords
+      });
+    }
+
     resultPanel.classList.remove("hidden");
     resultPanel.scrollIntoView({ behavior: "smooth", block: "start" });
   });
@@ -171,5 +199,7 @@
   if (selected) {
     player.src = currentAudio(selected).audio;
     applySpeed();
+    var selBtn = listEl.querySelector(".dict-item.selected");
+    if (selBtn && selBtn.scrollIntoView) selBtn.scrollIntoView({ block: "nearest" });
   }
 })();

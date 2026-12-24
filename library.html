@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dictation Library — DictationSetu</title>
+<meta name="description" content="Saari steno dictations ek jagah: English aur Hindi, court, office aur general matter. Apni dictation chuno aur practice shuru karo.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span data-brand>DictationSetu</span></a>
+    <nav class="main">
+      <a href="index.html#exams">Exams</a>
+      <a href="library.html">Library</a>
+      <a href="history.html">Meri History</a>
+      <a href="index.html#pricing">Premium</a>
+      <a class="cta" href="practice.html">Practice</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="practice-head">
+    <h1>Dictation Library</h1>
+    <p>Saari dictations yahan hain — English aur Hindi, court, office aur general matter. Filter lagao, dictation chuno, aur practice shuru karo. Har dictation mahila aur purush, dono awaazon me hai.</p>
+  </div>
+
+  <section class="panel">
+    <h2>Bhasha Chuno</h2>
+    <div class="speed-row" id="langRow" aria-label="Bhasha filter">
+      <button type="button" class="speed-btn filter-btn active" data-lang="all">Sab</button>
+      <button type="button" class="speed-btn filter-btn" data-lang="en">English</button>
+      <button type="button" class="speed-btn filter-btn" data-lang="hi">Hindi</button>
+    </div>
+    <h2 style="margin-top:18px;">Matter Ka Prakar</h2>
+    <div class="speed-row" id="catRow" aria-label="Category filter">
+      <button type="button" class="speed-btn filter-btn active" data-cat="all">Sab</button>
+      <button type="button" class="speed-btn filter-btn" data-cat="Court / Legal">Court / Legal</button>
+      <button type="button" class="speed-btn filter-btn" data-cat="Office / Administrative">Office / Administrative</button>
+      <button type="button" class="speed-btn filter-btn" data-cat="General">General</button>
+    </div>
+    <p class="note" id="libCount" style="margin-top:12px;"></p>
+  </section>
+
+  <div class="grid lib-grid" id="libGrid" style="margin-bottom:40px;"></div>
+  <p class="note hidden" id="libEmpty" style="text-align:center;margin-bottom:40px;">Is filter me koi dictation nahi mili. Dusra filter try karo.</p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <div class="logo"><span data-brand>DictationSetu</span></div>
+      <p data-brand-tagline>Steno Dictation Practice</p>
+    </div>
+    <div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+    <p class="fine">© <span id="year"></span> <span data-brand>DictationSetu</span>. Saara dictation matter original hai. Ye site kisi sarkari sanstha se judi hui nahi hai.</p>
+  </div>
+</footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/checker.js"></script>
+<script src="assets/library.js"></script>
+</body>
+</html>
