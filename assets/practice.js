@@ -5,6 +5,11 @@
   var dictations = window.DICTATIONS || [];
   var selected = dictations[0] || null;
   var targetWpm = 100;
+  var voice = "female"; /* "female" (Mahila) ya "male" (Purush) */
+
+  function currentAudio(d) {
+    return (d.voices && (d.voices[voice] || d.voices.female)) || { audio: d.audio, baseWpm: d.baseWpm };
+  }
 
   var listEl = document.getElementById("dictList");
   var player = document.getElementById("player");
@@ -27,7 +32,7 @@
         '<span class="m"></span>';
       btn.querySelector(".t").textContent = d.title;
       btn.querySelectorAll(".m")[0].textContent = d.category + " · " + d.exam;
-      btn.querySelectorAll(".m")[1].textContent = words + " shabd · asli speed " + d.baseWpm + " WPM";
+      btn.querySelectorAll(".m")[1].textContent = words + " shabd · asli speed " + currentAudio(d).baseWpm + " WPM";
       btn.addEventListener("click", function () { selectDictation(d); });
       listEl.appendChild(btn);
     });
@@ -36,7 +41,7 @@
   function selectDictation(d) {
     selected = d;
     renderList();
-    player.src = d.audio;
+    player.src = currentAudio(d).audio;
     applySpeed();
     resetTyping();
     resultPanel.classList.add("hidden");
@@ -45,15 +50,30 @@
   /* ---------- Speed ---------- */
   function applySpeed() {
     if (!selected) return;
-    var rate = targetWpm / selected.baseWpm;
+    var baseWpm = currentAudio(selected).baseWpm;
+    var rate = targetWpm / baseWpm;
     player.playbackRate = rate;
     if ("preservesPitch" in player) player.preservesPitch = true;
     if ("mozPreservesPitch" in player) player.mozPreservesPitch = true;
     if ("webkitPreservesPitch" in player) player.webkitPreservesPitch = true;
     speedNote.textContent =
-      "Audio ki asli (recorded) speed " + selected.baseWpm + " WPM hai. " +
+      "Audio ki asli (recorded) speed " + baseWpm + " WPM hai. " +
       targetWpm + " WPM par chalane ke liye player ki speed " + rate.toFixed(2) + "× kar di gayi hai (awaaz ki pitch wahi rahegi).";
   }
+
+  /* ---------- Awaaz (Mahila / Purush) ---------- */
+  document.querySelectorAll(".voice-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll(".voice-btn").forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      voice = btn.getAttribute("data-voice");
+      renderList();
+      if (selected) {
+        player.src = currentAudio(selected).audio;
+        applySpeed();
+      }
+    });
+  });
 
   document.querySelectorAll(".speed-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {
@@ -149,7 +169,7 @@
   /* ---------- Init ---------- */
   renderList();
   if (selected) {
-    player.src = selected.audio;
+    player.src = currentAudio(selected).audio;
     applySpeed();
   }
 })();
