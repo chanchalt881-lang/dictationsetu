@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dictation Practice — {{BRAND}}</title>
+<meta name="description" content="Steno dictation suno, transcription type karo aur turant galtiyaan, accuracy aur WPM dekho. English + Hindi dictations, 60–120 WPM.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span data-brand>DictationSetu</span></a>
+    <nav class="main">
+      <a href="index.html#exams">Exams</a>
+      <a href="index.html#how">Kaise Kaam Karta Hai</a>
+      <a href="index.html#pricing">Premium</a>
+      <a class="cta" href="practice.html">Practice</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="practice-head">
+    <h1>Dictation Practice</h1>
+    <p>Dictation chuno, speed set karo, sun kar shorthand me likho. Phir neeche transcription type karke <strong>Result Dekho</strong> dabao — galtiyaan rang ke saath dikh jayengi.</p>
+  </div>
+
+  <!-- Step 1: dictation chuno -->
+  <section class="panel">
+    <h2>1. Dictation Chuno</h2>
+    <div class="dict-list" id="dictList"></div>
+  </section>
+
+  <!-- Step 2: suno -->
+  <section class="panel">
+    <h2>2. Suno — Speed Chuno</h2>
+    <div class="speed-row" id="speedRow">
+      <button type="button" class="speed-btn" data-wpm="60">60 WPM</button>
+      <button type="button" class="speed-btn" data-wpm="80">80 WPM</button>
+      <button type="button" class="speed-btn active" data-wpm="100">100 WPM</button>
+      <button type="button" class="speed-btn" data-wpm="120">120 WPM</button>
+    </div>
+    <p class="note" id="speedNote"></p>
+    <audio id="player" controls preload="metadata"></audio>
+  </section>
+
+  <!-- Step 3: type karo -->
+  <section class="panel">
+    <h2>3. Transcription Type Karo</h2>
+    <div class="timer-row">
+      <div class="timer" id="timer">00:00</div>
+      <div class="word-count" id="wordCount">0 shabd</div>
+    </div>
+    <textarea class="transcription" id="transcription" placeholder="Yahan apni transcription type karo… Timer pehle akshar type karte hi shuru ho jayega." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+    <div class="timer-row">
+      <button type="button" class="btn" id="submitBtn">Result Dekho</button>
+      <button type="button" class="btn small secondary" id="resetBtn" style="color:var(--ink);border-color:var(--line);">Dobara Shuru Karo</button>
+    </div>
+  </section>
+
+  <!-- Result -->
+  <section class="panel hidden" id="resultPanel">
+    <h2>Tumhara Result</h2>
+    <div class="result-stats" id="resultStats"></div>
+    <div class="legend">
+      <span class="lg-omission">Chhoota shabd</span>
+      <span class="lg-addition">Extra shabd</span>
+      <span class="lg-spelling">Spelling galti (sahi shabd hare rang me)</span>
+    </div>
+    <div class="review" id="review"></div>
+    <p class="note" style="margin-top:14px;">Galtiyon ko dekh kar wahi dictation dobara try karo, ya upar se dusri dictation chuno. Roz ki practice hi speed aur accuracy dono badhati hai.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <div class="logo"><span data-brand>DictationSetu</span></div>
+      <p data-brand-tagline>Steno Dictation Practice</p>
+    </div>
+    <div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+    <p class="fine">© <span id="year"></span> <span data-brand>DictationSetu</span>. Saara dictation matter original hai.</p>
+  </div>
+</footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/checker.js"></script>
+<script src="assets/practice.js"></script>
+</body>
+</html>
