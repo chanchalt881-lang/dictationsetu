@@ -73,3 +73,43 @@
   markActive();
   window.addEventListener("hashchange", markActive);
 })();
+
+/* Premium polish: subtle scroll-reveal for cards/panels.
+   Progressive enhancement only — content is visible without JS,
+   and prefers-reduced-motion disables the effect entirely. */
+(function () {
+  "use strict";
+  if (!("IntersectionObserver" in window)) return;
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  function init() {
+    var els = document.querySelectorAll(
+      ".feature-card, .exam-card, .set-card, .lib-card, .step, .price-card, " +
+      ".custom-strip, .panel, .quick-link, .history-item"
+    );
+    if (!els.length) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.06, rootMargin: "0px 0px -4% 0px" });
+    els.forEach(function (el, i) {
+      el.classList.add("reveal");
+      el.style.transitionDelay = Math.min(i % 4, 3) * 45 + "ms";
+      io.observe(el);
+    });
+    /* Safety: never leave content hidden if observer misfires. */
+    setTimeout(function () {
+      els.forEach(function (el) { el.classList.add("in"); });
+    }, 2500);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
