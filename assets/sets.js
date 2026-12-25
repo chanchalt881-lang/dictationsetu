@@ -42,7 +42,7 @@
       name: "Free Practice Set",
       short: "FREE",
       languageLabel: "English + Hindi",
-      description: "Abhi saari 40 dictations bina login ke practice ke liye khuli hain.",
+      description: "Launch ke baad roz 2 free dictation (150–400 shabd) + ek 800-shabd trial. Abhi preview me saari 40 khuli hain.",
       criteria: {}
     },
     {
