@@ -69,6 +69,24 @@
           '<div class="history-acc ' + accCls + '">' + esc(a.accuracy) + "%</div>" +
           "</div>";
       }
+      if (a.type === "custom") {
+        return '<div class="history-item">' +
+          '<div class="history-main">' +
+            '<div class="t">' + esc(a.title || "Custom Dictation") +
+              '<span class="kind-tag">Custom Dictation</span></div>' +
+            '<div class="m">' + esc(fmtDate(a.ts)) +
+              " · " + (a.language === "hi" ? "Hindi" : "English") +
+              " · Awaaz: " + (a.voice === "male" ? "Purush" : "Mahila") +
+              " · Speed: " + esc(a.speedWpm) + " WPM" +
+              " · Typing: " + esc(a.typingWpm) + " WPM</div>" +
+            '<div class="m">Chhoote: ' + esc(a.omissions) +
+              " · Extra: " + esc(a.additions) +
+              " · Spelling: " + esc(a.spelling) +
+              " · Sahi: " + esc(a.correct) + "/" + esc(a.originalWords) + "</div>" +
+          "</div>" +
+          '<div class="history-acc ' + accCls + '">' + esc(a.accuracy) + "%</div>" +
+          "</div>";
+      }
       return '<div class="history-item">' +
         '<div class="history-main">' +
           '<div class="t">' + esc(a.title || a.dictationId || "Dictation") +

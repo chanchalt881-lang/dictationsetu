@@ -13,24 +13,57 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Seedha content par jao</a>
 
 <header class="site">
   <div class="wrap">
-    <a class="logo" href="index.html"><span data-brand>DictationSetu</span></a>
-    <nav class="main">
-      <a href="index.html#exams">Exams</a>
-      <a href="library.html">Library</a>
-      <a href="typing.html">Typing Test</a>
-      <a href="guides.html">Guide</a>
-      <a href="history.html">Meri History</a>
-      <a href="index.html#pricing">Premium</a>
-      <a class="cta" href="practice.html">Practice</a>
+    <div class="topbar-left">
+      <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Menu kholo ya band karo" aria-controls="appSidebar" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="logo" href="index.html"><span data-brand>DictationSetu</span></a>
+    </div>
+    <div class="topbar-right">
+      <a class="topbar-link" href="dashboard.html">Dashboard</a>
+      <a class="topbar-link" href="library.html">Dictation Sets</a>
       <span id="authSlot"></span>
-    </nav>
+      <a class="topbar-cta" href="practice.html">Practice Karo</a>
+    </div>
   </div>
 </header>
+<div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
+<div class="app-layout">
+    <aside class="app-sidebar" id="appSidebar" aria-label="Site navigation">
+      <div class="sidebar-intro">
+        <strong>Practice bina rukawat</strong>
+        <p>Sets, exam practice aur typing test bina login ke khule hain.</p>
+        <a href="dashboard.html">Dashboard dekho →</a>
+      </div>
+      <p class="sidebar-heading">Practice</p>
+      <nav class="sidebar-nav">
+        <a class="sidebar-link" data-nav="home" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+        <a class="sidebar-link" data-nav="dashboard" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="4" rx="1.5"/><rect x="13" y="10" width="7" height="10" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a>
+        <a class="sidebar-link" data-nav="sets" href="index.html#sets"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg><span>Dictation Sets</span></a>
+        <a class="sidebar-link" data-nav="exams" href="index.html#exams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-8M9.5 21v-8M14.5 21v-8M19 21v-8M3 10l9-6 9 6H3Z"/></svg><span>Exam-wise Practice</span></a>
+        <a class="sidebar-link" data-nav="custom" href="custom.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/><path d="M8 9h8M8 13h5"/><path d="m15.5 16.5 4-4 1.5 1.5-4 4H15.5z"/></svg><span>Custom Dictation</span></a>
+        <a class="sidebar-link" data-nav="typing" href="typing.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M7 14h10"/></svg><span>Typing Test</span></a>
+        <a class="sidebar-link" data-nav="weekly" href="weekly-test.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 15h3M8 18h6"/></svg><span>Weekly Test</span><span class="soon-pill">Jald</span></a>
+      </nav>
+      <p class="sidebar-heading">Meri Progress</p>
+      <nav class="sidebar-nav">
+        <a class="sidebar-link" data-nav="history" href="history.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.7"/><path d="M4 4v5h5M12 8v5l3 2"/></svg><span>Meri History</span></a>
+        <a class="sidebar-link" data-nav="guide" href="guides.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a2 2 0 0 1 2-2h13v18H7a2 2 0 0 0-2 2z"/><path d="M5 18a2 2 0 0 1 2-2h13"/></svg><span>Guide</span></a>
+        <a class="sidebar-link" data-nav="premium" href="index.html#pricing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><span>Premium</span></a>
+      </nav>
+      <div class="sidebar-premium">
+        <strong>Premium</strong>
+        <p>Unlimited practice, weekly rank aur gehri galti-analysis login launch ke baad.</p>
+        <a class="btn small" href="index.html#pricing">Premium Dekho</a>
+      </div>
+    </aside>
+    <div class="app-content">
 
-<main class="wrap">
+<main class="wrap" id="main-content">
   <div class="practice-head">
     <h1>Meri History</h1>
     <p>Har practice attempt yahan save hota hai, taaki tum apni accuracy aur speed ka sudhaar dekh sako.</p>
@@ -59,6 +92,9 @@
       <p data-brand-tagline>Steno Dictation Practice</p>
     </div>
     <div>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="custom.html">Custom Dictation</a>
+      <a href="weekly-test.html">Weekly Test</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
       <a href="privacy.html">Privacy Policy</a>
@@ -67,10 +103,13 @@
     <p class="fine">© <span id="year"></span> <span data-brand>DictationSetu</span>. Saara dictation matter original hai. Ye site kisi sarkari sanstha se judi hui nahi hai.</p>
   </div>
 </footer>
+    </div>
+</div>
 
 <script src="assets/config.js"></script>
 <script src="assets/history.js"></script>
 <script src="assets/auth.js"></script>
 <script src="assets/history-page.js"></script>
+<script src="assets/shell.js"></script>
 </body>
 </html>

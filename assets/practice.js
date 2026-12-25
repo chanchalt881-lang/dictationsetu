@@ -177,6 +177,7 @@
         ts: Date.now(),
         dictationId: selected.id,
         title: selected.title,
+        category: selected.category,
         language: selected.language,
         voice: voice,
         speedWpm: targetWpm,

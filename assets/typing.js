@@ -221,6 +221,7 @@
         ts: Date.now(),
         passageId: current.id,
         title: current.title,
+        category: current.category,
         language: current.language,
         durationMin: durationMin,
         grossWpm: s.grossWpm,

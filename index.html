@@ -4,147 +4,278 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DictationSetu — Steno Dictation Practice for SSC & Court Exams</title>
-<meta name="description" content="Free steno dictation practice for SSC Stenographer, High Court and court exams. Suno, shorthand me likho, transcription type karo aur turant galtiyaan, accuracy aur WPM dekho. English + Hindi dictations.">
+<meta name="description" content="Free steno dictation practice for SSC Stenographer, High Court and court exams. Dictation sets, exam-wise practice, typing test aur custom dictation — bina login browse karo. English + Hindi.">
 <link rel="canonical" href="https://chanchalt881-lang.github.io/dictationsetu/">
 <meta property="og:title" content="DictationSetu — Steno Dictation Practice for SSC & Court Exams">
-<meta property="og:description" content="Free steno dictation practice for SSC Stenographer, High Court and court exams. Suno, shorthand me likho, transcription type karo aur turant galtiyaan, accuracy aur WPM dekho. English + Hindi dictations.">
+<meta property="og:description" content="Dictation sets, exam-wise practice, typing test aur custom dictation. Suno, shorthand me likho, transcription type karo aur turant galtiyaan, accuracy aur WPM dekho.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chanchalt881-lang.github.io/dictationsetu/">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Seedha content par jao</a>
 
 <header class="site">
   <div class="wrap">
-    <a class="logo" href="index.html"><span data-brand>DictationSetu</span></a>
-    <nav class="main">
-      <a href="index.html#exams">Exams</a>
-      <a href="library.html">Library</a>
-      <a href="typing.html">Typing Test</a>
-      <a href="guides.html">Guide</a>
-      <a href="history.html">Meri History</a>
-      <a href="index.html#pricing">Premium</a>
-      <a class="cta" href="practice.html">Practice Shuru Karo</a>
+    <div class="topbar-left">
+      <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="Menu kholo ya band karo" aria-controls="appSidebar" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="logo" href="index.html"><span data-brand>DictationSetu</span></a>
+    </div>
+    <div class="topbar-right">
+      <a class="topbar-link" href="dashboard.html">Dashboard</a>
+      <a class="topbar-link" href="library.html">Dictation Sets</a>
       <span id="authSlot"></span>
-    </nav>
+      <a class="topbar-cta" href="practice.html">Practice Karo</a>
+    </div>
   </div>
 </header>
+<div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
+<div class="app-layout">
+    <aside class="app-sidebar" id="appSidebar" aria-label="Site navigation">
+      <div class="sidebar-intro">
+        <strong>Practice bina rukawat</strong>
+        <p>Sets, exam practice aur typing test bina login ke khule hain.</p>
+        <a href="dashboard.html">Dashboard dekho →</a>
+      </div>
+      <p class="sidebar-heading">Practice</p>
+      <nav class="sidebar-nav">
+        <a class="sidebar-link" data-nav="home" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+        <a class="sidebar-link" data-nav="dashboard" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="4" rx="1.5"/><rect x="13" y="10" width="7" height="10" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a>
+        <a class="sidebar-link" data-nav="sets" href="index.html#sets"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg><span>Dictation Sets</span></a>
+        <a class="sidebar-link" data-nav="exams" href="index.html#exams"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-8M9.5 21v-8M14.5 21v-8M19 21v-8M3 10l9-6 9 6H3Z"/></svg><span>Exam-wise Practice</span></a>
+        <a class="sidebar-link" data-nav="custom" href="custom.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/><path d="M8 9h8M8 13h5"/><path d="m15.5 16.5 4-4 1.5 1.5-4 4H15.5z"/></svg><span>Custom Dictation</span></a>
+        <a class="sidebar-link" data-nav="typing" href="typing.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M7 14h10"/></svg><span>Typing Test</span></a>
+        <a class="sidebar-link" data-nav="weekly" href="weekly-test.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 15h3M8 18h6"/></svg><span>Weekly Test</span><span class="soon-pill">Jald</span></a>
+      </nav>
+      <p class="sidebar-heading">Meri Progress</p>
+      <nav class="sidebar-nav">
+        <a class="sidebar-link" data-nav="history" href="history.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.7"/><path d="M4 4v5h5M12 8v5l3 2"/></svg><span>Meri History</span></a>
+        <a class="sidebar-link" data-nav="guide" href="guides.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4a2 2 0 0 1 2-2h13v18H7a2 2 0 0 0-2 2z"/><path d="M5 18a2 2 0 0 1 2-2h13"/></svg><span>Guide</span></a>
+        <a class="sidebar-link" data-nav="premium" href="index.html#pricing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9z"/></svg><span>Premium</span></a>
+      </nav>
+      <div class="sidebar-premium">
+        <strong>Premium</strong>
+        <p>Unlimited practice, weekly rank aur gehri galti-analysis login launch ke baad.</p>
+        <a class="btn small" href="index.html#pricing">Premium Dekho</a>
+      </div>
+    </aside>
+    <div class="app-content">
 
-<section class="hero">
-  <div class="wrap">
-    <h1>Steno Dictation Practice,<br><span class="hl">Exam Jaisi Speed</span> Ke Saath</h1>
-    <p>Dictation suno, shorthand me likho, phir transcription type karo — site turant bata degi kahan galti hui, accuracy kitni hai aur speed kitni WPM hai. English aur Hindi, dono dictations.</p>
-    <a class="btn" href="practice.html">Free Practice Shuru Karo</a>
-    <a class="btn secondary" href="#how">Pehle Samjho Kaise</a>
-  </div>
-</section>
+<main id="main-content">
+  <section class="hero dashboard-hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="hero-kicker">Bina login ke practice shuru karo</span>
+        <h1>Steno Dictation Practice,<br><span class="hl">Exam Jaisi Speed</span> Ke Saath</h1>
+        <p>Dictation suno, shorthand me likho, phir transcription type karo — site turant bata degi kahan galti hui, accuracy kitni hai aur speed kitni WPM hai.</p>
+        <form class="home-search" id="homeSearchForm" role="search">
+          <label class="sr-only" for="homeSearchInput">Dictation search karo</label>
+          <input id="homeSearchInput" type="search" placeholder="Dictation search karo — court, office, Hindi, SSC…" autocomplete="off">
+          <button type="submit">Search</button>
+          <div class="home-search-results hidden" id="homeSearchResults"></div>
+        </form>
+        <div class="hero-actions">
+          <a class="btn" href="library.html?set=free">Free Set Kholo</a>
+          <a class="btn secondary" href="custom.html">Apna Text Chalao</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="Practice summary">
+        <h2>Aaj ki practice</h2>
+        <div class="hero-stats">
+          <div><strong id="homeDictationCount">30</strong><span>dictations</span></div>
+          <div><strong>2</strong><span>bhashayein</span></div>
+          <div><strong>60–120</strong><span>WPM speed</span></div>
+          <div><strong>2</strong><span>awaazein</span></div>
+        </div>
+        <p>Sets, exam-wise practice aur typing test pehle se khule hain. Login aane par dashboard aur history har device par sync hogi.</p>
+        <a href="dashboard.html">Mera Dashboard Dekho →</a>
+      </aside>
+    </div>
+  </section>
 
-<section class="block" id="exams">
-  <div class="wrap">
-    <h2>Apne Exam Ke Hisab Se Practice Karo</h2>
-    <p class="sub">Har exam ka pattern alag hota hai. Apna exam chuno aur usi style ke matter par roz practice karo.</p>
-    <div class="grid">
-      <div class="card">
-        <span class="tag">SSC Stenographer</span>
-        <h3>Grade C &amp; D Practice</h3>
-        <p>80 aur 100 WPM ki dictations, office aur general matter ke saath — bilkul skill test wale pattern par.</p>
-        <a class="go" href="ssc-stenographer.html">Exam jaankari aur practice →</a>
+  <section class="block compact-block" id="tests">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Tests &amp; Exam</span>
+          <h2>Test, Exam aur Alerts</h2>
+        </div>
+        <p class="sub">Jo live hai wo abhi use karo; jo login ke baad aayega, use saaf taur par “jald aa raha hai” likha hai.</p>
       </div>
-      <div class="card">
-        <span class="tag">High Court</span>
-        <h3>Court Matter Dictations</h3>
-        <p>Legal aur court style ka matter — judgment, order aur vakil ki dalil jaisi bhasha, taaki asli exam me ajnabi na lage.</p>
-        <a class="go" href="high-court-steno.html">Exam jaankari aur practice →</a>
-      </div>
-      <div class="card">
-        <span class="tag">Hindi Dictation</span>
-        <h3>हिंदी श्रुतलेख अभ्यास</h3>
-        <p>हिंदी dictations saaf awaaz me, alag-alag speed par. Mangal, Remington ya KrutiDev — jis font me type karte ho, usi me transcription jama karo.</p>
-        <a class="go" href="library.html?lang=hi">Practice karo →</a>
-      </div>
-      <div class="card">
-        <span class="tag">English Dictation</span>
-        <h3>English Speed Building</h3>
-        <p>60 WPM se shuru karke 120 WPM tak — speed dheere-dheere badhao, accuracy par nazar rakhte hue.</p>
-        <a class="go" href="library.html?lang=en">Practice karo →</a>
-      </div>
-      <div class="card">
-        <span class="tag">Typing Test</span>
-        <h3>English + Hindi Typing Test</h3>
-        <p>1, 2 ya 5 minute me apni typing speed (WPM) aur accuracy naapo — har akshar sahi-galti rang ke saath dikhega.</p>
-        <a class="go" href="typing.html">Typing test do →</a>
-      </div>
-      <div class="card soon">
-        <span class="tag">Jald Aa Raha Hai</span>
-        <h3>Weekly Test &amp; Rank</h3>
-        <p>Har hafte all-India test aur leaderboard, taaki pata chale tum baaki students ke muqable kahan khade ho.</p>
+      <div class="grid feature-grid">
+        <article class="card feature-card accent-blue">
+          <span class="tag">Weekly Test</span>
+          <h3>Har Hafte ka Test</h3>
+          <p>Login ke baad weekly dictation test aur all-India rank milegi. Abhi koi nakli rank ya live test nahi dikhaya gaya hai.</p>
+          <a class="go" href="weekly-test.html">Kaise kaam karega →</a>
+        </article>
+        <article class="card feature-card accent-green">
+          <span class="tag">Live Hai</span>
+          <h3>Typing Test</h3>
+          <p>English aur Hindi typing test — 1, 2 ya 5 minute me net WPM aur accuracy naapo.</p>
+          <a class="go" href="typing.html">Typing test do →</a>
+        </article>
+        <article class="card feature-card accent-amber">
+          <span class="tag">Your Exam</span>
+          <h3>Apna Exam Chuno</h3>
+          <p>SSC, High Court, DSSSB ya AIIMS — pattern samjho aur usi hisab se dictation set chuno.</p>
+          <a class="go" href="#exams">Exam chuno →</a>
+        </article>
+        <article class="card feature-card accent-purple">
+          <span class="tag">Exam Alerts</span>
+          <h3>Notification Alerts</h3>
+          <p>Login ke baad exam notification aur skill-test updates ke alerts jodne ka plan hai. Abhi ye feature live nahi hai.</p>
+          <a class="go" href="weekly-test.html">Aane wale features dekho →</a>
+        </article>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="block" id="how" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
-  <div class="wrap">
-    <h2>Kaise Kaam Karta Hai</h2>
-    <p class="sub">Chaaro step bilkul asli skill test jaise hain.</p>
-    <div class="steps">
-      <div class="step">
-        <div class="num">1</div>
-        <h3>Suno</h3>
-        <p>Apni speed chuno — 60, 80, 100 ya 120 WPM — aur dictation play karo.</p>
+  <section class="block compact-block" id="exams">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Exam-wise Practice</span>
+          <h2>Exam Ke Hisab Se Practice Karo</h2>
+        </div>
+        <p class="sub">Har exam ka pattern alag hota hai. Apna exam chuno aur usi style ke matter par roz practice karo.</p>
       </div>
-      <div class="step">
-        <div class="num">2</div>
-        <h3>Shorthand Me Likho</h3>
-        <p>Notebook par shorthand outlines banao, jaise asli exam me karte ho.</p>
-      </div>
-      <div class="step">
-        <div class="num">3</div>
-        <h3>Type Karo</h3>
-        <p>Timer ke saath transcription type karo. Timer tumhari typing speed bhi naapega.</p>
-      </div>
-      <div class="step">
-        <div class="num">4</div>
-        <h3>Result Dekho</h3>
-        <p>Chhoote shabd, extra shabd, spelling galtiyaan, accuracy % aur WPM — sab turant, rang ke saath highlight hokar.</p>
+      <div class="grid exam-grid">
+        <article class="card exam-card">
+          <span class="exam-icon" aria-hidden="true">SSC</span>
+          <h3>SSC Stenographer</h3>
+          <p>Grade C aur D ke liye office/general matter, 80–100 WPM focus ke saath.</p>
+          <a class="go" href="ssc-stenographer.html">Exam page aur practice →</a>
+        </article>
+        <article class="card exam-card">
+          <span class="exam-icon" aria-hidden="true">HC</span>
+          <h3>High Court Steno</h3>
+          <p>Court order, judgment aur legal bhasha wali dictations.</p>
+          <a class="go" href="high-court-steno.html">Exam page aur practice →</a>
+        </article>
+        <article class="card exam-card">
+          <span class="exam-icon" aria-hidden="true">DS</span>
+          <h3>DSSSB Steno</h3>
+          <p>Delhi ke steno posts ke liye office aur Hindi matter par focus.</p>
+          <a class="go" href="dsssb-steno.html">Exam page aur practice →</a>
+        </article>
+        <article class="card exam-card">
+          <span class="exam-icon" aria-hidden="true">AI</span>
+          <h3>AIIMS Steno</h3>
+          <p>General aur office matter ke saath transcription accuracy ki practice.</p>
+          <a class="go" href="aiims-steno.html">Exam page aur practice →</a>
+        </article>
+        <article class="card exam-card soon">
+          <span class="exam-icon" aria-hidden="true">HS</span>
+          <h3>HSSC Steno</h3>
+          <p>Is exam ka alag page jald aayega. Tab tak court aur office sets se practice karo.</p>
+          <a class="go" href="library.html?set=court">Court set kholo →</a>
+        </article>
+        <article class="card exam-card soon">
+          <span class="exam-icon" aria-hidden="true">DDA</span>
+          <h3>DDA Steno</h3>
+          <p>Is exam ka alag page jald aayega. Tab tak office matter set sabse upyogi rahega.</p>
+          <a class="go" href="library.html?set=office">Office set kholo →</a>
+        </article>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="block" id="pricing">
-  <div class="wrap">
-    <h2>Free Shuru Karo, Premium Jab Chaho</h2>
-    <p class="sub">Roz ki practice free hai. Zyada dictations aur gehri galti-analysis ke liye premium hai — students ke budget me.</p>
-    <div class="pricing">
-      <div class="price-card">
-        <h3>Free</h3>
-        <div class="price">₹0</div>
-        <ul>
-          <li>Roz 2 dictation practice</li>
-          <li>60–120 WPM speed selector</li>
-          <li>Accuracy aur WPM result</li>
-          <li>English + Hindi dictations</li>
-        </ul>
-        <a class="btn small" href="practice.html">Free Shuru Karo</a>
+  <section class="block compact-block" id="sets">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">Dictation Sets</span>
+          <h2>Apne Goal Ke Hisab Se Set Chuno</h2>
+        </div>
+        <p class="sub">Saare set maujooda 30 original dictations se bane hain. Har set bina login ke khulta hai.</p>
       </div>
-      <div class="price-card featured">
-        <span class="badge">Sabse Zyada Value</span>
-        <h3>Premium</h3>
-        <div class="price">₹99 <small>/ mahina</small></div>
-        <p class="note">ya ₹499 poore saal ke liye</p>
-        <ul>
-          <li>Unlimited dictation practice</li>
-          <li>Saare exam-wise sets (SSC, High Court, DSSSB…)</li>
-          <li>Detailed mistake analysis — kaun se shabd baar-baar galat hote hain</li>
-          <li>Weekly test aur all-India rank</li>
-          <li>Bina ads ke practice</li>
-        </ul>
-        <a class="btn small" href="practice.html">Pehle Free Try Karo</a>
+      <div class="grid set-grid" id="setGrid"></div>
+      <div class="custom-strip">
+        <div>
+          <h3>Apna matter hai?</h3>
+          <p>Apna English ya Hindi text paste karo, browser ki awaaz me dictation suno aur transcription check karo.</p>
+        </div>
+        <a class="btn small" href="custom.html">Custom Dictation Chalao</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <section class="block compact-block" id="english-dictations">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">English Practice</span>
+          <h2>English Dictations</h2>
+        </div>
+        <p class="sub">Court, office, general aur lambe English dictations — category ke hisab se chune hue sets.</p>
+      </div>
+      <div class="grid set-grid" id="englishSetGrid"></div>
+    </div>
+  </section>
+
+  <section class="block compact-block" id="hindi-dictations">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">हिंदी अभ्यास</span>
+          <h2>Hindi Dictations</h2>
+        </div>
+        <p class="sub">Hindi court, office aur general matter. Mangal, Remington ya KrutiDev — jis layout me type karte ho, usi me transcription jama karo.</p>
+      </div>
+      <div class="grid set-grid" id="hindiSetGrid"></div>
+    </div>
+  </section>
+
+  <section class="block" id="how" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <h2>Kaise Kaam Karta Hai</h2>
+      <p class="sub">Chaaro step bilkul asli skill test jaise hain.</p>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h3>Suno</h3><p>Apni speed chuno — 60, 80, 100 ya 120 WPM — aur dictation play karo.</p></div>
+        <div class="step"><div class="num">2</div><h3>Shorthand Me Likho</h3><p>Notebook par shorthand outlines banao, jaise asli exam me karte ho.</p></div>
+        <div class="step"><div class="num">3</div><h3>Type Karo</h3><p>Timer ke saath transcription type karo. Timer tumhari typing speed bhi naapega.</p></div>
+        <div class="step"><div class="num">4</div><h3>Result Dekho</h3><p>Chhoote shabd, extra shabd, spelling galtiyaan, accuracy % aur WPM — sab turant.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="pricing">
+    <div class="wrap">
+      <h2>Free Shuru Karo, Premium Jab Chaho</h2>
+      <p class="sub">Roz ki practice free hai. Zyada dictations aur gehri galti-analysis ke liye premium hai — students ke budget me.</p>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Free</h3>
+          <div class="price">₹0</div>
+          <ul>
+            <li>Roz 2 dictation practice</li>
+            <li>60–120 WPM speed selector</li>
+            <li>Accuracy aur WPM result</li>
+            <li>English + Hindi dictations</li>
+          </ul>
+          <a class="btn small" href="practice.html">Free Shuru Karo</a>
+        </div>
+        <div class="price-card featured">
+          <span class="badge">Sabse Zyada Value</span>
+          <h3>Premium</h3>
+          <div class="price">₹99 <small>/ mahina</small></div>
+          <p class="note">ya ₹499 poore saal ke liye</p>
+          <ul>
+            <li>Unlimited dictation practice</li>
+            <li>Saare exam-wise sets (SSC, High Court, DSSSB…)</li>
+            <li>Detailed mistake analysis — kaun se shabd baar-baar galat hote hain</li>
+            <li>Weekly test aur all-India rank</li>
+            <li>Bina ads ke practice</li>
+          </ul>
+          <a class="btn small" href="practice.html">Pehle Free Try Karo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
 <footer class="site">
   <div class="wrap">
@@ -153,6 +284,9 @@
       <p data-brand-tagline>Steno Dictation Practice</p>
     </div>
     <div>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="custom.html">Custom Dictation</a>
+      <a href="weekly-test.html">Weekly Test</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
       <a href="privacy.html">Privacy Policy</a>
@@ -161,8 +295,15 @@
     <p class="fine">© <span id="year"></span> <span data-brand>DictationSetu</span>. Saara dictation matter original hai. Ye site kisi sarkari sanstha se judi hui nahi hai.</p>
   </div>
 </footer>
+    </div>
+</div>
 
 <script src="assets/config.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/checker.js"></script>
+<script src="assets/sets.js"></script>
 <script src="assets/auth.js"></script>
+<script src="assets/home.js"></script>
+<script src="assets/shell.js"></script>
 </body>
 </html>
