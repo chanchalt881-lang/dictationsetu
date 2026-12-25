@@ -9,16 +9,14 @@ window.SITE = {
   premiumMonthly: 99,
   premiumYearly: 499,
 
-  /* Backend (login/premium) — launch tak BAND rakho.
-     Domain + Cloudflare deploy ke baad:
-       enabled: true,
-       apiBase: "https://api.dictationsetu.com",
-       googleClientId: "asli-client-id.apps.googleusercontent.com"
-     Tab tak GitHub Pages preview bilkul pehle jaisa chalega. */
+  /* Backend (login/premium) — TEST live (25 Dec 2026, bina domain).
+     Site GitHub Pages par, API Cloudflare Worker par.
+     Domain milne ke baad apiBase https://api.dictationsetu.com hoga
+     aur Google origin me naya domain jodna hoga. */
   backend: {
-    enabled: false, // Google Client ID milte hi true karna hai
-    apiBase: "https://dictationsetu-api.chanchalt881.workers.dev", // TEST deploy (25 Dec 2026); domain ke baad api.dictationsetu.com
-    googleClientId: "PLACEHOLDER_GOOGLE_CLIENT_ID.apps.googleusercontent.com"
+    enabled: true,
+    apiBase: "https://dictationsetu-api.chanchalt881.workers.dev",
+    googleClientId: "513726636499-u1r8oi11n3mm48i6l5afau7a9lvfeo93.apps.googleusercontent.com"
   }
 };
 

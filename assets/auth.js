@@ -1,11 +1,11 @@
 /* ============================================================
-   DictationSetu Auth + Premium integration (Week 4).
+   DictationSetu Auth + Premium integration.
    FEATURE FLAG: window.SITE.backend.enabled
-   - false (abhi): ye file kuch nahi karti. GitHub Pages preview
-     bilkul pehle jaisa chalega — koi login button nahi, koi
-     network call nahi, history localStorage me hi rahegi.
-   - true (launch par, domain + backend deploy ke baad):
-     Google sign-in button, session, attempt sync, premium gate.
+   - true (25 Dec 2026 se TEST live): topbar me Google sign-in,
+     session, attempt sync, roz-2-free entitlement gate.
+     Bina login practice preview ki tarah chalti rahegi;
+     login ke baad free-limit backend se lagu hoga.
+   - false: ye file kuch nahi karti, koi network call nahi.
    Config assets/config.js me hai (apiBase, googleClientId).
    ============================================================ */
 (function (global) {
@@ -49,6 +49,7 @@
     state.subscription = null;
     state.entitlement = null;
     renderAuthSlot();
+    renderPremiumGate();
   }
 
   function api(path, options) {
@@ -83,7 +84,8 @@
       setSession(data.token, data.user, data.subscription);
       refreshEntitlement();
     }).catch(function () {
-      /* Login fail — chup chaap guest mode me raho, practice nahi rukegi */
+      alert("Login nahi ho paya. Internet check karke dobara try karo — bina login bhi practice chal sakti hai.");
+      renderAuthSlot();
     });
   }
 
@@ -104,7 +106,7 @@
     document.head.appendChild(s);
   }
 
-  /* Nav me #authSlot ho to wahan login button / user naam dikhao */
+  /* Topbar #authSlot me login button / user photo+naam+logout dikhao */
   function renderAuthSlot() {
     if (!state.enabled) return;
     var slot = document.getElementById("authSlot");
@@ -112,6 +114,15 @@
     if (state.user) {
       var premium = state.subscription && state.subscription.premium;
       slot.innerHTML = "";
+      slot.className = "auth-slot";
+      if (state.user.picture) {
+        var img = document.createElement("img");
+        img.className = "auth-avatar";
+        img.src = state.user.picture;
+        img.alt = "";
+        img.referrerPolicy = "no-referrer";
+        slot.appendChild(img);
+      }
       var label = document.createElement("span");
       label.className = "auth-user";
       label.textContent = (state.user.name || state.user.email) +
@@ -125,9 +136,26 @@
       slot.appendChild(btn);
     } else if (global.google && global.google.accounts) {
       slot.innerHTML = "";
+      slot.className = "auth-slot";
       global.google.accounts.id.renderButton(slot, {
         theme: "outline", size: "medium", text: "signin_with"
       });
+    } else {
+      /* GIS script load hone tak khaali jagah ki jagah Login button */
+      slot.innerHTML = "";
+      slot.className = "auth-slot";
+      var loginBtn = document.createElement("button");
+      loginBtn.type = "button";
+      loginBtn.className = "auth-btn";
+      loginBtn.textContent = "Login";
+      loginBtn.addEventListener("click", function () {
+        if (global.google && global.google.accounts) {
+          global.google.accounts.id.prompt();
+        } else {
+          loadGoogleScript();
+        }
+      });
+      slot.appendChild(loginBtn);
     }
   }
 
@@ -147,11 +175,19 @@
    * Sirf tab jab backend enabled ho AUR user login ho AUR premium na ho
    * AUR aaj ki 2 free dictation ho chuki hon. Warna kuch nahi dikhta.
    */
+  function setPracticeBlocked(blocked) {
+    ["player", "transcription", "submitBtn"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.disabled = !!blocked;
+    });
+  }
+
   function renderPremiumGate() {
     if (!state.enabled) return;
     var existing = document.getElementById("premiumGate");
     var e = state.entitlement;
     var blocked = !!(e && !e.premium && e.canPractice === false);
+    setPracticeBlocked(blocked);
     if (!blocked) {
       if (existing) existing.remove();
       return;
@@ -269,6 +305,12 @@
     loadGoogleScript();
     var token = getToken();
     if (token) {
+      /* Cached user turant dikhao, /api/me se phir confirm hoga */
+      try {
+        var cached = global.localStorage.getItem(USER_KEY);
+        if (cached) state.user = JSON.parse(cached);
+      } catch (e) { /* ignore */ }
+      renderAuthSlot();
       api("/api/me").then(function (data) {
         setSession(null, data.user, data.subscription);
         refreshEntitlement();
