@@ -32,7 +32,7 @@
     }).join("");
   }
 
-  renderSets("setGrid", ["free", "court", "office", "general", "hindi", "long", "speed-builder"]);
+  renderSets("setGrid", ["exam-800", "exam-1000", "exam-500", "exam-400", "free", "court", "office", "general", "hindi", "long", "speed-builder"]);
   renderSets("englishSetGrid", ["english", "english-court", "english-office", "english-general", "english-long"]);
   renderSets("hindiSetGrid", ["hindi", "hindi-court", "hindi-office", "hindi-general", "hindi-long"]);
 

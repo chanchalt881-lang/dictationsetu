@@ -3,7 +3,8 @@
    baseWpm = us audio ki asli measured speed (words / duration).
    Audio seedha ~90 WPM par record ki gayi hai (koi slow-down processing nahi,
    isliye awaaz saaf hai). Speed selector playbackRate = targetWpm / baseWpm.
-   Kul 30 dictations: 16 English + 14 Hindi (Week 2). */
+   Kul 40 dictations: 30 practice (16 English + 14 Hindi) + 10 exam-pattern
+   lambe (800/1000/500/400 shabd, SSC/Delhi HC/Allahabad/DSSSB/AIIMS pattern). */
 window.DICTATIONS = [
   {
     "id": "court-en-01",
@@ -11,6 +12,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / SSC",
     "language": "en",
+    "wordCount": 177,
     "voices": {
       "female": {
         "audio": "audio/dictation-court-en-female.mp3",
@@ -31,6 +33,7 @@ window.DICTATIONS = [
     "category": "Office / Administrative",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 164,
     "voices": {
       "female": {
         "audio": "audio/dictation-office-en-female.mp3",
@@ -51,6 +54,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 152,
     "voices": {
       "female": {
         "audio": "audio/dictation-hindi-female.mp3",
@@ -71,6 +75,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / SSC",
     "language": "en",
+    "wordCount": 185,
     "voices": {
       "female": {
         "audio": "audio/court-en-02-female.mp3",
@@ -91,6 +96,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / SSC",
     "language": "en",
+    "wordCount": 183,
     "voices": {
       "female": {
         "audio": "audio/court-en-03-female.mp3",
@@ -111,6 +117,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / SSC",
     "language": "en",
+    "wordCount": 177,
     "voices": {
       "female": {
         "audio": "audio/court-en-04-female.mp3",
@@ -131,6 +138,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / SSC",
     "language": "en",
+    "wordCount": 182,
     "voices": {
       "female": {
         "audio": "audio/court-en-05-female.mp3",
@@ -151,6 +159,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / SSC",
     "language": "en",
+    "wordCount": 427,
     "voices": {
       "female": {
         "audio": "audio/court-en-06-female.mp3",
@@ -171,6 +180,7 @@ window.DICTATIONS = [
     "category": "Office / Administrative",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 168,
     "voices": {
       "female": {
         "audio": "audio/office-en-02-female.mp3",
@@ -191,6 +201,7 @@ window.DICTATIONS = [
     "category": "Office / Administrative",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 183,
     "voices": {
       "female": {
         "audio": "audio/office-en-03-female.mp3",
@@ -211,6 +222,7 @@ window.DICTATIONS = [
     "category": "Office / Administrative",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 175,
     "voices": {
       "female": {
         "audio": "audio/office-en-04-female.mp3",
@@ -231,6 +243,7 @@ window.DICTATIONS = [
     "category": "Office / Administrative",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 178,
     "voices": {
       "female": {
         "audio": "audio/office-en-05-female.mp3",
@@ -251,6 +264,7 @@ window.DICTATIONS = [
     "category": "Office / Administrative",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 478,
     "voices": {
       "female": {
         "audio": "audio/office-en-06-female.mp3",
@@ -271,6 +285,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 195,
     "voices": {
       "female": {
         "audio": "audio/general-en-01-female.mp3",
@@ -291,6 +306,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 199,
     "voices": {
       "female": {
         "audio": "audio/general-en-02-female.mp3",
@@ -311,6 +327,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 187,
     "voices": {
       "female": {
         "audio": "audio/general-en-03-female.mp3",
@@ -331,6 +348,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC Stenographer",
     "language": "en",
+    "wordCount": 195,
     "voices": {
       "female": {
         "audio": "audio/general-en-04-female.mp3",
@@ -351,6 +369,7 @@ window.DICTATIONS = [
     "category": "Office / Administrative",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 178,
     "voices": {
       "female": {
         "audio": "audio/office-hi-01-female.mp3",
@@ -371,6 +390,7 @@ window.DICTATIONS = [
     "category": "Office / Administrative",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 173,
     "voices": {
       "female": {
         "audio": "audio/office-hi-02-female.mp3",
@@ -391,6 +411,7 @@ window.DICTATIONS = [
     "category": "Office / Administrative",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 173,
     "voices": {
       "female": {
         "audio": "audio/office-hi-03-female.mp3",
@@ -411,6 +432,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 168,
     "voices": {
       "female": {
         "audio": "audio/general-hi-01-female.mp3",
@@ -431,6 +453,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 175,
     "voices": {
       "female": {
         "audio": "audio/general-hi-02-female.mp3",
@@ -451,6 +474,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 161,
     "voices": {
       "female": {
         "audio": "audio/general-hi-03-female.mp3",
@@ -471,6 +495,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 154,
     "voices": {
       "female": {
         "audio": "audio/general-hi-04-female.mp3",
@@ -491,6 +516,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 159,
     "voices": {
       "female": {
         "audio": "audio/general-hi-05-female.mp3",
@@ -511,6 +537,7 @@ window.DICTATIONS = [
     "category": "General",
     "exam": "SSC / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 433,
     "voices": {
       "female": {
         "audio": "audio/general-hi-06-female.mp3",
@@ -531,6 +558,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 226,
     "voices": {
       "female": {
         "audio": "audio/court-hi-01-female.mp3",
@@ -551,6 +579,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 229,
     "voices": {
       "female": {
         "audio": "audio/court-hi-02-female.mp3",
@@ -571,6 +600,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 219,
     "voices": {
       "female": {
         "audio": "audio/court-hi-03-female.mp3",
@@ -591,6 +621,7 @@ window.DICTATIONS = [
     "category": "Court / Legal",
     "exam": "High Court / Court Hindi Steno",
     "language": "hi",
+    "wordCount": 480,
     "voices": {
       "female": {
         "audio": "audio/court-hi-04-female.mp3",
@@ -604,5 +635,215 @@ window.DICTATIONS = [
       }
     },
     "text": "परिवादी ने इस परिवाद में यह कथन किया है कि उसने विपक्षी कंपनी से अपने घर के लिए एक जल शोधक यंत्र खरीदा था, जिसके लिए उसने पूर्ण मूल्य का भुगतान उसी दिन कर दिया था। कंपनी के विक्रेता ने उसे आश्वासन दिया था कि यंत्र पर दो वर्ष की वारंटी रहेगी और किसी भी खराबी की स्थिति में निःशुल्क मरम्मत अथवा नया यंत्र उपलब्ध कराया जाएगा। परिवादी का कहना है कि खरीद के कुछ ही सप्ताह पश्चात यंत्र से पानी का रिसाव प्रारंभ हो गया और शुद्ध जल प्राप्त होना बंद हो गया। उसने कंपनी के सेवा केंद्र में कई बार शिकायत दर्ज कराई, किंतु प्रत्येक बार उसे केवल आश्वासन दिया गया और कोई स्थायी समाधान नहीं किया गया। एक बार तकनीशियन घर पर आया भी, परंतु उसने केवल अस्थायी मरम्मत करके यंत्र को उसी स्थिति में छोड़ दिया। परिवादी ने अंततः लिखित नोटिस भेजकर या तो यंत्र बदलने अथवा धनराशि वापस करने की माँग की, किंतु कंपनी की ओर से कोई संतोषजनक उत्तर प्राप्त नहीं हुआ। इसके विपरीत, विपक्षी कंपनी की ओर से प्रस्तुत उत्तर में यह कहा गया है कि यंत्र में कोई निर्माण संबंधी दोष नहीं था और खराबी परिवादी द्वारा अनुचित उपयोग के कारण उत्पन्न हुई थी। कंपनी का यह भी तर्क था कि परिवादी ने निर्धारित प्रक्रिया के अनुसार शिकायत दर्ज नहीं कराई, इसलिए वह किसी क्षतिपूर्ति का अधिकारी नहीं है। आयोग ने दोनों पक्षों की बहस सुनी तथा प्रस्तुत दस्तावेजों, जिनमें क्रय रसीद, वारंटी कार्ड और शिकायतों की प्रतियाँ सम्मिलित हैं, का सावधानीपूर्वक परीक्षण किया। अभिलेखों से यह स्पष्ट होता है कि परिवादी ने समय पर शिकायतें दर्ज कराई थीं और सेवा केंद्र की ओर से उन्हें गंभीरता से नहीं लिया गया। कंपनी यह सिद्ध करने में असफल रही है कि यंत्र की खराबी परिवादी के अनुचित उपयोग का परिणाम थी। उपभोक्ता को गुणवत्तापूर्ण वस्तु और समय पर सेवा प्राप्त करने का अधिकार है, और वारंटी अवधि में बार-बार खराबी आना सेवा में कमी को दर्शाता है। किसी भी व्यापारिक संस्था का यह दायित्व है कि वह अपने उत्पाद की गुणवत्ता बनाए रखे और ग्राहक की उचित शिकायत का शीघ्र निवारण करे। यदि ऐसा नहीं किया जाता, तो उपभोक्ता का विश्वास समाप्त होता है और उसे अनावश्यक मानसिक कष्ट तथा आर्थिक हानि उठानी पड़ती है। वर्तमान प्रकरण में परिवादी को लंबे समय तक शुद्ध पेयजल से वंचित रहना पड़ा और उसे बार-बार सेवा केंद्र के चक्कर लगाने पड़े। अतः आयोग यह आदेश पारित करता है कि विपक्षी कंपनी एक माह के भीतर परिवादी को नया जल शोधक यंत्र उपलब्ध कराए अथवा यंत्र का पूर्ण मूल्य वापस करे। इसके अतिरिक्त, मानसिक कष्ट और वाद व्यय के रूप में परिवादी को उचित क्षतिपूर्ति भी प्रदान की जाए। यदि निर्धारित अवधि में आदेश का पालन नहीं किया जाता है, तो परिवादी विधि अनुसार कार्यवाही करने के लिए स्वतंत्र होगा। परिवाद को उपर्युक्त निर्देशों के साथ स्वीकार किया जाता है और प्रकरण का निस्तारण किया जाता है।"
+  },
+  {
+    "id": "exam800-court-en-01",
+    "title": "Exam Pattern 800 Shabd — Court Matter (English)",
+    "category": "Court / Legal",
+    "exam": "SSC Grade D / AIIMS / DSSSB",
+    "language": "en",
+    "wordCount": 808,
+    "voices": {
+      "female": {
+        "audio": "audio/exam800-court-en-01-female.mp3",
+        "baseWpm": 94,
+        "durationSec": 516
+      },
+      "male": {
+        "audio": "audio/exam800-court-en-01-male.mp3",
+        "baseWpm": 91,
+        "durationSec": 531
+      }
+    },
+    "text": "This appeal has been filed against the order passed by the learned Tribunal, by which the claim of the appellant for restoration of his seniority was rejected. The appellant was initially appointed as a clerk in the department after following the prescribed procedure of selection. During the course of his employment, a departmental enquiry was initiated against him on the allegation that he had remained absent from duty without prior permission. The enquiry officer, after recording the evidence of the witnesses, submitted a report holding that the charge had not been proved against the appellant. The disciplinary authority, however, did not agree with the findings of the enquiry officer and imposed a penalty of withholding of increments for a period of three years. Aggrieved by the said penalty, the appellant approached the Tribunal, which dismissed his application on the ground that the punishment was not disproportionate to the misconduct alleged against him.\n\nLearned counsel appearing on behalf of the appellant has submitted that the impugned order suffers from a serious legal infirmity and cannot be sustained in the eyes of law. It has been argued that when the enquiry officer had exonerated the appellant from all the charges, the disciplinary authority was required to record cogent reasons for taking a different view. No such reasons were recorded in the order of punishment, and the appellant was also not given an opportunity to represent against the proposed disagreement. Counsel has further submitted that the absence of the appellant was neither wilful nor deliberate, as he had submitted a medical certificate duly issued by a government hospital. It is, therefore, contended that the entire proceedings stand vitiated for violation of the principles of natural justice and fair play.\n\nOn the other hand, learned counsel for the respondents has supported the order passed by the Tribunal and has submitted that no interference is called for in the exercise of appellate jurisdiction. According to the respondents, the appellant remained absent for a long period without obtaining leave in advance, and such conduct amounts to a serious breach of discipline in a public office. It has been argued that the disciplinary authority is the sole judge of the facts, and the court should not substitute its own opinion for the opinion of the competent authority. It is further contended that the punishment imposed upon the appellant is minor in nature and does not call for any interference by this court.\n\nWe have heard learned counsel for the parties at length and have carefully perused the record placed before us. The central question which arises for consideration is whether the disciplinary authority could impose a penalty upon the appellant without recording reasons for disagreeing with the findings of the enquiry officer. It is now well settled that where the enquiry officer exonerates an employee, the disciplinary authority may still take a different view, but it must do so after applying its mind to the evidence on record. The authority is also required to communicate the tentative reasons for disagreement to the employee and to consider the representation submitted by him before passing the final order. In the present case, the order of punishment does not disclose any reason whatsoever for rejecting the findings recorded in favour of the appellant. Such a course is plainly contrary to the requirements of fairness which must govern every departmental proceeding against a government servant.\n\nWe are also of the considered view that the Tribunal failed to examine the matter from this important legal angle. The Tribunal proceeded merely on the assumption that the punishment was proportionate, without considering whether the procedure adopted by the authority was valid in law. If the procedure itself is defective, the resulting order cannot be sustained merely because the penalty appears to be small or moderate. The medical certificate produced by the appellant also deserved a fair consideration, particularly when the charge related only to absence from duty during the period of illness.\n\nFor the reasons recorded above, we are satisfied that the impugned orders cannot be allowed to stand and deserve to be set aside. Accordingly, the appeal is allowed, and the order passed by the Tribunal as well as the order of punishment are hereby quashed. The respondents are directed to restore the seniority of the appellant and to grant him all consequential benefits arising from the setting aside of the penalty. The arrears, if any, shall be calculated and paid to the appellant within a period of three months from the date of receipt of a certified copy of this order. It is, however, made clear that the respondents shall be at liberty to proceed afresh in accordance with law, if they so desire, after giving due opportunity of hearing to the appellant. There shall be no order as to costs in the facts and circumstances of the present case."
+  },
+  {
+    "id": "exam800-office-en-01",
+    "title": "Exam Pattern 800 Shabd — Office Matter (English)",
+    "category": "Office / Administrative",
+    "exam": "SSC Grade D / AIIMS / DSSSB",
+    "language": "en",
+    "wordCount": 808,
+    "voices": {
+      "female": {
+        "audio": "audio/exam800-office-en-01-female.mp3",
+        "baseWpm": 93,
+        "durationSec": 520
+      },
+      "male": {
+        "audio": "audio/exam800-office-en-01-male.mp3",
+        "baseWpm": 88,
+        "durationSec": 549
+      }
+    },
+    "text": "Subject: Digitisation of office records and instructions for proper maintenance of files in all sections.\n\nAll heads of sections are hereby informed that a special drive for the digitisation of office records will commence from the first working day of the next month. The drive has been approved by the competent authority with a view to reducing dependence on paper files, improving the speed of disposal, and ensuring safe preservation of important official documents. Every section will be required to identify the files which are pending, the files which have been closed during the last five years, and the records which are required to be preserved permanently under the existing instructions. Section heads will nominate one official from their respective sections who will act as the nodal person for coordination with the record room and the computer cell.\n\nIt has been observed during recent inspections that many files are being maintained without proper numbering, indexing, and noting of page numbers. In several cases, correspondence received from other offices has not been placed in the concerned file, resulting in delay in taking decisions and unnecessary duplication of work. All officials are, therefore, directed to ensure that every paper received in the section is diarised on the same day and placed in the relevant file without delay. Whenever a file is sent to another section or to a senior officer, its movement should be entered in the file movement register so that its location can be traced at any time.\n\nA meeting of all section heads was held under the chairmanship of the Deputy Director to review the progress of pending references and to discuss the arrangements for the proposed digitisation drive. During the meeting, it was decided that each section would complete the listing of its records within fifteen days and submit the list to the administration branch in the prescribed format. It was also decided that no original record would be destroyed merely because its scanned copy has been prepared, unless specific approval is obtained from the competent authority in accordance with the record retention schedule.\n\nThe administration branch will arrange additional scanners and will prepare a weekly roster so that every section gets adequate time for scanning its records. Officials engaged in this work should take due care to ensure that the scanned image is clear, complete, and readable, and that no page is missed during the process. After scanning, the nodal official will verify the electronic copy with the original file and will record a certificate to that effect in the register maintained for this purpose. Confidential and secret files will not be scanned on the common facility and will be dealt with separately as per the instructions issued from time to time.\n\nAll sections are further requested to review the pendency of letters and references received from the public and from other government offices. It has been decided that every reference should ordinarily be disposed of within thirty days of its receipt, and where a final reply cannot be sent within this period, an interim reply should invariably be issued. Section heads will submit a monthly statement showing the number of references received, the number disposed of, and the number still pending with reasons for pendency. The statement should reach the administration branch by the fifth day of every month so that it can be placed before the senior officers for review. Cases involving court matters, audit objections, and grievances of employees should be given priority and should not be allowed to remain pending without valid reasons.\n\nIn order to improve discipline and punctuality in the office, all officials are reminded that attendance should be marked through the biometric system immediately on arrival and before departure. Applications for leave should be submitted well in advance through the proper channel, except in cases of sudden illness or unavoidable emergency. Officials proceeding on leave should hand over charge of their pending work to the official nominated by the section head and should also inform the dealing assistant about urgent matters requiring attention during their absence. No official should leave the headquarters during holidays without obtaining prior permission from the competent authority, where such permission is required under the rules.\n\nThis circular may be brought to the notice of all officials working in the sections, and a copy thereof may be placed on the notice board for general information. Compliance with these instructions will be reviewed in the next monthly meeting, and section heads will be required to report the progress made by their respective sections. Any difficulty faced in implementation of these instructions may be brought to the notice of the undersigned so that suitable clarification can be issued at the earliest. It is expected that all officials will extend their full cooperation in making this drive successful and in improving the overall efficiency of the office."
+  },
+  {
+    "id": "exam800-general-en-01",
+    "title": "Exam Pattern 800 Shabd — General Matter (English)",
+    "category": "General",
+    "exam": "SSC Grade D / AIIMS / DSSSB",
+    "language": "en",
+    "wordCount": 783,
+    "voices": {
+      "female": {
+        "audio": "audio/exam800-general-en-01-female.mp3",
+        "baseWpm": 87.0,
+        "durationSec": 540.2
+      },
+      "male": {
+        "audio": "audio/exam800-general-en-01-male.mp3",
+        "baseWpm": 87.9,
+        "durationSec": 534.4
+      }
+    },
+    "text": "In recent years, the idea of a smart and sustainable city has moved from discussion in seminars to practical work on the ground in many parts of the country. A city is not judged only by the height of its buildings or the width of its roads. It is judged by the quality of daily life it offers to ordinary citizens. Clean drinking water, safe streets, reliable public transport, green public spaces, and honest administration together decide whether people feel proud of the place where they live. When these basic services improve, confidence grows, and citizens begin to cooperate more willingly with public institutions.\nOne of the most visible changes is taking place in public transport. Electric buses, better footpaths, cycle tracks, and integrated ticketing systems are slowly reducing dependence on private vehicles. The benefit is not limited to lower pollution. Travel becomes cheaper for students and workers, roads become less crowded, and accidents decline when traffic is organised with care. However, technology alone cannot solve every problem. A bus service succeeds only when buses arrive on time, stops are clean and safe, routes serve real needs, and information is available in simple language. Planning must therefore begin with the experience of the passenger, not merely with the purchase of new vehicles.\nWater management is another area where careful planning has become urgent. Many towns receive enough rainfall during the monsoon, yet face shortages during summer because rainwater is allowed to flow away without being stored. Rooftop harvesting, restoration of ponds, protection of wetlands, and repair of leaking pipelines can together make a meaningful difference. Equally important is the treatment and reuse of waste water for gardens, construction, and industry. Such measures save fresh water for drinking and reduce the burden on rivers. Citizens also have a role to play by avoiding waste, reporting leakages, and keeping drains free from plastic and household refuse.\nSolid waste management shows how public habits and municipal systems must work together. Segregation of waste at home into wet waste, dry waste, and hazardous waste makes recycling easier and reduces the quantity reaching landfill sites. Composting of kitchen waste can produce useful manure for parks and farms, while paper, metal, glass, and plastic can return to industry through proper channels. The success of any such programme depends on regular collection, fair payment to sanitation workers, and clear communication with residents. When people see that separated waste is actually processed separately, their trust increases and participation improves.\nDigital services have also changed the relationship between citizens and government offices. Birth certificates, land records, tax payments, licences, and grievance registration can now be completed online in many places, saving time and reducing unnecessary visits. Yet digital access must not become a new barrier for the elderly, the poor, or those living in remote areas. Service centres, help desks, and training programmes remain necessary so that no citizen is excluded. Privacy and data security must receive equal attention, because public trust is damaged quickly when personal information is misused or leaked.\nEducation and public health form the foundation of long term development. A good school does more than prepare children for examinations. It builds curiosity, discipline, language skills, and respect for others. Similarly, a primary health centre that provides timely treatment, vaccination, and guidance on nutrition prevents small illnesses from becoming serious and expensive. Investment in teachers, nurses, doctors, and supporting staff is therefore not an expense to be postponed, but a responsibility that shapes the future of the nation. Community participation through parent committees and local health groups helps keep these institutions accountable and responsive.\nEmployment opportunities grow when cities support small enterprises, skill training, and honest markets. Young people need practical skills that match the needs of industry, agriculture, services, and the growing digital economy. Short courses in accounting, machine operation, hospitality, health care support, computer applications, and repair work can open doors for those who could not pursue long formal education. At the same time, fair wages, safe workplaces, and social security must be protected so that growth does not leave workers behind. Development is meaningful only when its benefits reach every section of society.\nIn conclusion, progress should be measured not merely by announcements and inaugurations, but by steady improvement in the lives of citizens. Clean air, dependable services, equal opportunity, and accountable governance are achievable goals when planning is honest, execution is transparent, and citizens participate with a sense of shared responsibility. The future of our towns and cities will depend on decisions taken today in homes, offices, schools, and public institutions. If each person performs his or her duty with sincerity, development will become a living reality rather than a promise repeated on public platforms."
+  },
+  {
+    "id": "exam800-general-hi-01",
+    "title": "Exam Pattern 800 Shabd — Samanya Vishay (Hindi)",
+    "category": "General",
+    "exam": "SSC Grade D / AIIMS / DSSSB",
+    "language": "hi",
+    "wordCount": 783,
+    "voices": {
+      "female": {
+        "audio": "audio/exam800-general-hi-01-female.mp3",
+        "baseWpm": 90.8,
+        "durationSec": 517.2
+      },
+      "male": {
+        "audio": "audio/exam800-general-hi-01-male.mp3",
+        "baseWpm": 91.4,
+        "durationSec": 514.2
+      }
+    },
+    "text": "आधुनिक समय में किसी भी देश की प्रगति केवल बड़ी इमारतों, चौड़ी सड़कों और तेज़ मशीनों से नहीं मापी जाती। असली प्रगति तब दिखाई देती है जब सामान्य नागरिक को स्वच्छ पानी, अच्छी शिक्षा, समय पर चिकित्सा, सुरक्षित यात्रा और ईमानदार प्रशासन उपलब्ध हो। जब जनता को यह विश्वास हो जाता है कि सरकारी व्यवस्था उनके हित में काम कर रही है, तब वे भी अपने कर्तव्यों का पालन अधिक जिम्मेदारी से करने लगते हैं। इसलिए विकास का अर्थ केवल आर्थिक वृद्धि नहीं है, बल्कि जीवन की गुणवत्ता में निरंतर सुधार है।\nशिक्षा किसी भी समाज की सबसे मजबूत नींव होती है। विद्यालय में बच्चे केवल पुस्तकों का ज्ञान नहीं प्राप्त करते, बल्कि अनुशासन, सहयोग, समय का सम्मान और प्रश्न पूछने की आदत भी सीखते हैं। अच्छे शिक्षक विद्यार्थियों में जिज्ञासा जगाते हैं और उन्हें अपने विचार स्पष्ट रूप से व्यक्त करना सिखाते हैं। ग्रामीण क्षेत्रों में भी गुणवत्तापूर्ण शिक्षा उपलब्ध कराना सरकार और समाज दोनों की साझा जिम्मेदारी है। पुस्तकालय, प्रयोगशाला, खेल का मैदान और स्वच्छ शौचालय जैसी सुविधाएँ शिक्षा के वातावरण को बेहतर बनाती हैं। बालिकाओं की शिक्षा पर विशेष ध्यान देना आवश्यक है, क्योंकि शिक्षित माता पूरे परिवार के स्वास्थ्य और भविष्य को सुधारती है।\nस्वास्थ्य सेवाओं का महत्व भी शिक्षा से कम नहीं है। प्राथमिक स्वास्थ्य केंद्र यदि समय पर उपचार, टीकाकरण और पोषण संबंधी सलाह उपलब्ध कराएँ, तो अनेक गंभीर बीमारियों को प्रारंभ में ही रोका जा सकता है। स्वच्छता, संतुलित आहार, नियमित व्यायाम और शुद्ध पेयजल अच्छे स्वास्थ्य की बुनियादी शर्तें हैं। अस्पतालों में डॉक्टरों, नर्सों और अन्य कर्मचारियों की पर्याप्त संख्या होनी चाहिए, ताकि मरीजों को लंबी प्रतीक्षा न करनी पड़े। ग्रामीण क्षेत्रों में चिकित्सा सुविधाएँ बढ़ाने से लोगों को छोटे उपचार के लिए भी दूर शहरों की यात्रा नहीं करनी पड़ेगी।\nपर्यावरण संरक्षण आज प्रत्येक नागरिक का कर्तव्य बन गया है। वृक्षारोपण केवल एक दिन का कार्यक्रम नहीं होना चाहिए, बल्कि लगाए गए पौधों की देखभाल भी नियमित रूप से की जानी चाहिए। नदियों, तालाबों और अन्य जल स्रोतों को प्रदूषण से बचाना आवश्यक है, क्योंकि जल ही जीवन का आधार है। वर्षा जल संचयन, कचरे का पृथक्करण और प्लास्टिक के अनावश्यक उपयोग में कमी लाकर हम पर्यावरण की रक्षा में महत्वपूर्ण योगदान दे सकते हैं। सार्वजनिक परिवहन का उपयोग बढ़ाने से ईंधन की बचत होती है और वायु प्रदूषण भी घटता है।\nडिजिटल सेवाओं ने सरकारी कार्यालयों और नागरिकों के बीच संबंधों को सरल बनाया है। अब अनेक प्रमाण पत्र, आवेदन और भुगतान घर बैठे किए जा सकते हैं, जिससे समय और धन दोनों की बचत होती है। फिर भी यह ध्यान रखना आवश्यक है कि वृद्ध नागरिकों और दूरदराज के क्षेत्रों में रहने वाले लोगों को तकनीक के कारण कठिनाई न हो। सेवा केंद्रों पर सहायता उपलब्ध कराना और लोगों को डिजिटल साक्षरता का प्रशिक्षण देना इस दिशा में उपयोगी कदम हैं। व्यक्तिगत जानकारी की सुरक्षा भी उतनी ही महत्वपूर्ण है, क्योंकि विश्वास टूटने पर लोग नई व्यवस्था से दूर हो जाते हैं।\nरोजगार के अवसर बढ़ाना युवाओं के भविष्य के लिए अत्यंत आवश्यक है। कौशल विकास कार्यक्रमों के माध्यम से युवाओं को लेखा, कंप्यूटर, मशीन संचालन, स्वास्थ्य सेवा, आतिथ्य और मरम्मत जैसे व्यावहारिक कार्यों का प्रशिक्षण दिया जा सकता है। छोटे उद्योगों और स्वयं सहायता समूहों को ऋण तथा विपणन संबंधी सहायता मिलने से स्थानीय स्तर पर रोजगार बढ़ता है। महिलाओं को आर्थिक रूप से आत्मनिर्भर बनाना परिवार और समाज दोनों के लिए लाभदायक है। कार्यस्थल पर सुरक्षा, उचित वेतन और सम्मानजनक व्यवहार प्रत्येक श्रमिक का अधिकार होना चाहिए।\nकृषि और ग्रामीण विकास का क्षेत्र भी राष्ट्रीय प्रगति में महत्वपूर्ण भूमिका निभाता है। किसानों को समय पर बीज, उर्वरक, सिंचाई और उचित मूल्य उपलब्ध हो, तो उनकी आय बढ़ती है और गाँवों में खुशहाली आती है। आधुनिक तकनीक, मृदा परीक्षण और मौसम संबंधी जानकारी का उपयोग करके खेती को अधिक लाभदायक बनाया जा सकता है। भंडारण और परिवहन की अच्छी व्यवस्था से फसल की बर्बादी घटती है तथा उपभोक्ताओं को भी उचित दाम पर खाद्य पदार्थ मिलते हैं। सहकारी समितियाँ किसानों को सामूहिक शक्ति प्रदान करती हैं और उन्हें बिचौलियों पर निर्भरता से मुक्ति दिलाने में सहायता करती हैं। ग्रामीण सड़कों, बिजली और संचार सुविधाओं के विस्तार से गाँव शहरों से जुड़ते हैं और नए अवसर उत्पन्न होते हैं।\nअंत में यह कहा जा सकता है कि देश का उज्ज्वल भविष्य केवल सरकारी योजनाओं से नहीं बनेगा, बल्कि नागरिकों की सक्रिय भागीदारी से बनेगा। जब प्रत्येक व्यक्ति अपने कर्तव्य का पालन ईमानदारी से करेगा, नियमों का सम्मान करेगा और दूसरों के अधिकारों का ध्यान रखेगा, तब विकास का लाभ समाज के अंतिम व्यक्ति तक पहुँचेगा। शिक्षा, स्वास्थ्य, पर्यावरण और रोजगार के क्षेत्र में निरंतर प्रयास ही हमें एक स्वच्छ, सुरक्षित और समृद्ध समाज की ओर ले जा सकते हैं। यही सच्ची प्रगति का मार्ग है और यही हमारी सामूहिक जिम्मेदारी भी है।"
+  },
+  {
+    "id": "exam400-court-hi-01",
+    "title": "400 Shabd — Nyayalaya Matter (Hindi)",
+    "category": "Court / Legal",
+    "exam": "Allahabad HC / DSSSB",
+    "language": "hi",
+    "wordCount": 408,
+    "voices": {
+      "female": {
+        "audio": "audio/exam400-court-hi-01-female.mp3",
+        "baseWpm": 86.2,
+        "durationSec": 284.0
+      },
+      "male": {
+        "audio": "audio/exam400-court-hi-01-male.mp3",
+        "baseWpm": 87.1,
+        "durationSec": 280.9
+      }
+    },
+    "text": "माननीय न्यायालय के समक्ष प्रस्तुत इस प्रकरण में मुख्य प्रश्न यह है कि क्या संबंधित पक्ष को सुनवाई का पर्याप्त अवसर प्रदान किया गया था अथवा नहीं। याचिकाकर्ता के विद्वान अधिवक्ता का कथन है कि आदेश पारित करने से पूर्व उन्हें आवश्यक दस्तावेज उपलब्ध नहीं कराए गए और उनकी आपत्तियों पर विचार भी नहीं किया गया। दूसरी ओर, प्रतिवादी पक्ष का तर्क है कि सभी नोटिस नियमानुसार भेजे गए थे और याचिकाकर्ता स्वयं निर्धारित तिथियों पर उपस्थित नहीं हुए। दोनों पक्षों के तर्क सुनने के पश्चात न्यायालय ने अभिलेख का सावधानीपूर्वक परीक्षण किया।\nअभिलेख से यह स्पष्ट होता है कि नोटिस पंजीकृत डाक द्वारा भेजा गया था और उसकी प्राप्ति की सूचना भी कार्यालय में उपलब्ध है। किंतु जिस रिपोर्ट के आधार पर अंतिम आदेश पारित किया गया, उसकी प्रति याचिकाकर्ता को उपलब्ध कराए जाने का कोई स्पष्ट प्रमाण अभिलेख में नहीं है। न्याय के सिद्धांत के अनुसार, किसी भी व्यक्ति के विरुद्ध निर्णय लेने से पूर्व उसे उन तथ्यों की जानकारी दी जानी चाहिए जिनके आधार पर निर्णय लिया जा रहा है। प्राकृतिक न्याय का यह सिद्धांत प्रशासनिक और न्यायिक दोनों प्रकार की कार्यवाहियों में समान रूप से लागू होता है।\nन्यायालय का मत है कि केवल औपचारिक नोटिस भेज देना ही पर्याप्त नहीं होता। संबंधित पक्ष को अपना पक्ष प्रभावी ढंग से प्रस्तुत करने का वास्तविक अवसर मिलना चाहिए। यदि महत्वपूर्ण दस्तावेज उपलब्ध न कराए जाएँ, तो सुनवाई का उद्देश्य ही समाप्त हो जाता है। साथ ही यह भी आवश्यक है कि प्रत्येक पक्ष निर्धारित तिथि पर उपस्थित होकर कार्यवाही में सहयोग करे।\nइन परिस्थितियों को ध्यान में रखते हुए न्यायालय ने विवादित आदेश को निरस्त कर दिया और प्रकरण को संबंधित प्राधिकारी के समक्ष पुनः विचार हेतु भेज दिया। प्राधिकारी को निर्देश दिया गया है कि वह सभी आवश्यक दस्तावेजों की प्रति याचिकाकर्ता को उपलब्ध कराए, लिखित आपत्तियाँ प्राप्त करे और सुनवाई का उचित अवसर देने के पश्चात कारण सहित नया आदेश पारित करे। यह संपूर्ण कार्यवाही निर्धारित समय सीमा के भीतर पूरी की जाएगी, ताकि प्रकरण अनावश्यक रूप से लंबित न रहे।\nन्यायालय ने यह भी स्पष्ट किया कि इस आदेश से प्रकरण के गुण दोष पर कोई अंतिम मत व्यक्त नहीं किया गया है। संबंधित प्राधिकारी सभी तथ्यों और साक्ष्यों पर स्वतंत्र रूप से विचार करेगा तथा विधि के अनुसार निर्णय लेगा। दोनों पक्षों को निर्देश दिया जाता है कि वे कार्यवाही में पूर्ण सहयोग करें और अनावश्यक विलंब से बचें। इस प्रकार याचिका का निस्तारण उपरोक्त निर्देशों के साथ किया जाता है।"
+  },
+  {
+    "id": "exam400-office-en-01",
+    "title": "400 Shabd — Office Matter (English)",
+    "category": "Office / Administrative",
+    "exam": "DSSSB Grade D / Allahabad HC",
+    "language": "en",
+    "wordCount": 418,
+    "voices": {
+      "female": {
+        "audio": "audio/exam400-office-en-01-female.mp3",
+        "baseWpm": 94.5,
+        "durationSec": 265.3
+      },
+      "male": {
+        "audio": "audio/exam400-office-en-01-male.mp3",
+        "baseWpm": 92.0,
+        "durationSec": 272.7
+      }
+    },
+    "text": "The annual review meeting of the department was held on Monday in the conference hall under the chairmanship of the Director. Officers from all sections attended the meeting and presented reports on the work completed during the previous quarter. The Director appreciated the efforts made by the staff in clearing pending files and improving the response time for public grievances. At the same time, he pointed out that delays still occur in cases where information is awaited from field offices. He directed all section officers to review such cases every week and to bring serious difficulties to the notice of the administration without delay.\nIt was decided that a central register will be maintained for recording the receipt and disposal of important references. Each section will update the register daily and the supervisory officer will examine it every Friday. Special attention will be given to references received from senior offices and to matters involving court directions or public complaints. The Director also emphasised that noting on files should be clear, brief, and based on facts. Unnecessary correspondence should be avoided, and decisions should be recorded with reasons so that the record remains complete and transparent.\nThe meeting also discussed the training needs of newly recruited staff. It was agreed that a short orientation programme will be organised next month covering office procedure, record management, computer applications, and conduct rules. Senior officers will act as resource persons and will share practical experience with the participants. In addition, a help desk will be set up in the establishment section to guide employees regarding leave, service records, and welfare matters.\nThe finance section reported that expenditure during the quarter remained within the sanctioned budget and that no major audit objection was pending. Officers were requested to submit bills and supporting documents in time so that payments to vendors and employees are not delayed. It was also decided that monthly statements will be circulated to all sections for verification before final submission.\nRegarding infrastructure, the administration informed that repair work in the record room will begin shortly and alternative arrangements have been made for safe storage of files. All sections were asked to complete the weeding out of old records according to the prescribed schedule and to prepare lists of files due for review. The Director concluded the meeting by reminding everyone that courtesy towards visitors, punctuality, and teamwork are essential for maintaining public trust. The next review meeting will be held after three months to assess progress on the decisions taken."
+  },
+  {
+    "id": "exam1000-office-en-01",
+    "title": "Grade C Pattern 1000 Shabd — Office Matter (English)",
+    "category": "Office / Administrative",
+    "exam": "SSC Grade C / AIIMS PA",
+    "language": "en",
+    "wordCount": 999,
+    "voices": {
+      "female": {
+        "audio": "audio/exam1000-office-en-01-female.mp3",
+        "baseWpm": 87,
+        "durationSec": 692
+      },
+      "male": {
+        "audio": "audio/exam1000-office-en-01-male.mp3",
+        "baseWpm": 89,
+        "durationSec": 675
+      }
+    },
+    "text": "Good administration is not measured only by the number of schemes that are announced from time to time. It is measured by the manner in which ordinary work is performed in offices every day, by the courtesy shown to visitors, and by the promptness with which files are examined and decisions are communicated to the persons concerned. In a large public office, thousands of letters, applications, reports and proposals are received during the course of a year. If these papers are allowed to accumulate without proper examination, delay becomes a habit and public confidence begins to decline. Therefore, every officer and every member of the staff must understand that timely disposal is not a favour to the citizen but a basic duty of the administration.\n\nThe first requirement of an efficient office is a clear and simple system of work. Every section should know the subjects allotted to it, the authority competent to take a decision, and the time within which a case should ordinarily be disposed of. A well maintained register, whether in physical form or on a computer, helps the office to trace the movement of every file. It should be possible at any moment to know where a particular case is pending, since when it has been pending, and what action is required next. Such transparency not only improves supervision but also protects honest employees, because the record speaks for itself.\n\nWith the growth of digital technology, the nature of office work has changed considerably during the last few years. Many services which earlier required repeated visits to government buildings are now available through online portals. Applications can be submitted from home, fees can be paid through electronic means, and the progress of a request can be watched without standing in a queue. This change has brought convenience to the public, but it has also placed a new responsibility upon the administration. Online systems must remain simple, reliable and accessible to persons who are not very familiar with computers. Help desks should be maintained at suitable places, and clear instructions should be displayed in easy language.\n\nAt the same time, the introduction of computers does not by itself guarantee efficiency. If old procedures are merely transferred to a new machine, the same delays will continue in a different form. The real benefit of digitisation is obtained when unnecessary steps are removed, duplicate records are avoided, and information already available with one section is not demanded again from the applicant. Departments should examine their forms and procedures from time to time and ask whether every column, every certificate and every signature is truly necessary.\n\nTraining of personnel is another important aspect of administrative reform. Rules and instructions change frequently, and new schemes are introduced with new conditions and new methods of reporting. Unless employees are given proper training, they cannot be expected to implement these changes correctly. It should help the staff to understand the purpose of a scheme, the difficulties likely to arise in the field, and the manner in which those difficulties should be reported to higher authorities. Officers who work in direct contact with the public require special attention, because their conduct creates the first impression of the administration. Patience, clarity and respectful behaviour are as important as knowledge of rules.\n\nCoordination between different departments is often the weakest link in the chain of administration. The construction of a school building, for example, may require land from one authority, funds from another, teachers from a third, and water and electricity from still others. If these agencies work without consultation, the building may remain incomplete or may remain unused for want of staff. Regular meetings at the district level, with a clear agenda and recorded decisions, can prevent such waste. Each department should nominate a responsible officer for coordination, and the progress of joint works should be reviewed every month. Where a difficulty cannot be resolved locally, it should be referred promptly to the competent authority instead of being allowed to linger.\n\nFinancial discipline is equally essential for good administration. Public money is collected from the people and must be spent with the same care with which a prudent person spends his own income. Every proposal involving expenditure should clearly state its necessity, its estimated cost, and the benefit expected from it. Purchases should be made through transparent procedures so that fair prices are obtained and no suspicion arises. Accounts must be maintained up to date, and audit objections should be settled without delay. It is sometimes observed that funds are spent hurriedly at the end of the financial year merely to avoid surrender.\n\nGrievance redressal deserves special attention in every office. A name may be wrongly entered, a payment may be delayed, or an application may be rejected for a reason which the applicant does not understand. What matters is how quickly and how fairly the mistake is corrected once it is brought to notice. Every office should provide an easy method for lodging complaints, should acknowledge each complaint, and should inform the complainant about the action taken. Complaints should also be studied as a whole, because a large number of complaints on the same subject usually indicates a defect in the procedure itself.\n\nFinally, it must be remembered that administration is ultimately a human activity. Behind every file there is a person, and behind every rule there is a purpose. Officers should apply rules with understanding and should not allow procedure to defeat the very object for which the procedure was created. Where discretion is available, it should be exercised fairly, consistently and in the public interest. Regular inspection, honest reporting and recognition of good work can create an atmosphere in which employees take pride in their duties. If offices become prompt, transparent and courteous, the citizen will naturally develop trust in public institutions. That trust is the greatest strength of a democratic administration, and it can be earned only through daily conduct, careful work and a sincere desire to serve the people."
+  },
+  {
+    "id": "exam1000-general-hi-01",
+    "title": "Grade C Pattern 1000 Shabd — Samanya Vishay (Hindi)",
+    "category": "General",
+    "exam": "SSC Grade C / AIIMS PA",
+    "language": "hi",
+    "wordCount": 1000,
+    "voices": {
+      "female": {
+        "audio": "audio/exam1000-general-hi-01-female.mp3",
+        "baseWpm": 92,
+        "durationSec": 653
+      },
+      "male": {
+        "audio": "audio/exam1000-general-hi-01-male.mp3",
+        "baseWpm": 92,
+        "durationSec": 653
+      }
+    },
+    "text": "किसी भी समाज की प्रगति केवल उसकी आर्थिक स्थिति से नहीं आंकी जा सकती। वास्तविक प्रगति वह है जिसमें प्रत्येक व्यक्ति को शिक्षा का अवसर मिले, उसका स्वास्थ्य सुरक्षित रहे, उसे स्वच्छ वातावरण प्राप्त हो और वह अपने जीवन के संबंध में सोच समझकर निर्णय ले सके। यदि देश के नागरिक शिक्षित, स्वस्थ और जागरूक होंगे तो वे अपने परिवार, अपने गांव या शहर और अंततः पूरे देश के विकास में सकारात्मक योगदान दे सकेंगे। इसलिए विकास की चर्चा करते समय हमें केवल बड़ी योजनाओं और बड़े भवनों की ओर नहीं देखना चाहिए, बल्कि उन मूलभूत सुविधाओं पर भी ध्यान देना चाहिए जो सामान्य व्यक्ति के दैनिक जीवन को प्रभावित करती हैं।\n\nशिक्षा मनुष्य के जीवन का सबसे महत्वपूर्ण आधार है। शिक्षा केवल पुस्तकों का ज्ञान प्राप्त करना नहीं है, बल्कि यह व्यक्ति को सोचने, समझने और सही तथा गलत के बीच अंतर करने की क्षमता प्रदान करती है। एक शिक्षित व्यक्ति अपने अधिकारों को जानता है, अपने कर्तव्यों को समझता है और समाज में होने वाले परिवर्तनों के प्रति सजग रहता है। प्राथमिक शिक्षा प्रत्येक बच्चे का अधिकार होना चाहिए, क्योंकि यही वह नींव है जिस पर उसका भविष्य खड़ा होता है। यदि बचपन में पढ़ने लिखने और गणित की मूल बातें अच्छी तरह सीख ली जाएं तो आगे की पढ़ाई सरल हो जाती है। इसके विपरीत, प्रारंभिक शिक्षा में कमजोरी रहने पर विद्यार्थी धीरे धीरे पढ़ाई से दूर होने लगता है।\n\nविद्यालयों का वातावरण भी शिक्षा की गुणवत्ता में महत्वपूर्ण भूमिका निभाता है। वहां योग्य शिक्षक, स्वच्छ पेयजल, शौचालय, पुस्तकालय और खेल का मैदान भी होना चाहिए। शिक्षक का व्यवहार विद्यार्थियों के मन पर गहरा प्रभाव डालता है। यदि शिक्षक धैर्य, स्नेह और अनुशासन के साथ पढ़ाए तो बच्चे विद्यालय आने में रुचि लेते हैं। अभिभावकों को भी चाहिए कि वे बच्चों की पढ़ाई पर नियमित ध्यान दें, उनके प्रश्नों का उत्तर देने का प्रयास करें और उन्हें घर पर पढ़ने का उपयुक्त वातावरण उपलब्ध कराएं। शिक्षा केवल विद्यालय की जिम्मेदारी नहीं है, यह परिवार और समाज की साझा जिम्मेदारी है।\n\nस्वास्थ्य भी विकास का उतना ही महत्वपूर्ण पक्ष है। स्वस्थ व्यक्ति ही नियमित रूप से कार्य कर सकता है, पढ़ाई में मन लगा सकता है और अपने परिवार की देखभाल कर सकता है। बीमारी के कारण न केवल धन का व्यय होता है, बल्कि समय और श्रम की भी हानि होती है। इसलिए रोग होने के बाद उपचार की व्यवस्था के साथ साथ रोगों की रोकथाम पर भी ध्यान देना आवश्यक है। स्वच्छ जल पीना, पौष्टिक भोजन करना, नियमित व्यायाम करना और पर्याप्त नींद लेना अच्छे स्वास्थ्य के सरल उपाय हैं। हाथ धोने जैसी छोटी आदतें भी अनेक संक्रामक रोगों से बचाव कर सकती हैं। गांवों और छोटे शहरों में प्राथमिक स्वास्थ्य केंद्रों की स्थिति मजबूत करना विशेष रूप से आवश्यक है, ताकि सामान्य रोगों का उपचार समय पर और निकट स्थान पर मिल सके।\n\nपर्यावरण का संरक्षण आज के समय की सबसे बड़ी आवश्यकताओं में से एक है। पेड़ पौधे हमें शुद्ध वायु देते हैं, वर्षा में सहायता करते हैं, मिट्टी को कटने से बचाते हैं और अनेक जीव जंतुओं को आश्रय प्रदान करते हैं। परंतु बढ़ती जनसंख्या, अनियंत्रित निर्माण और वनों की कटाई के कारण पर्यावरण पर निरंतर दबाव बढ़ रहा है। प्रत्येक नागरिक का कर्तव्य है कि वह कचरा उचित स्थान पर डाले, प्लास्टिक का प्रयोग कम करे, जल का अपव्यय रोके और अपने आस पास हरियाली बढ़ाने में सहयोग करे। पर्यावरण की रक्षा केवल सरकार का कार्य नहीं है, इसमें समाज के प्रत्येक वर्ग की भागीदारी आवश्यक है।\n\nयुवा वर्ग किसी भी देश की सबसे बड़ी शक्ति होता है। युवाओं में ऊर्जा, उत्साह और नई बातें सीखने की क्षमता होती है। यदि उन्हें उचित शिक्षा, कौशल प्रशिक्षण और रोजगार के अवसर मिलें तो वे देश को आगे ले जाने में महत्वपूर्ण भूमिका निभा सकते हैं। आज के समय में केवल डिग्री प्राप्त करना पर्याप्त नहीं है, व्यावहारिक कौशल का महत्व भी बढ़ गया है। कंप्यूटर, तकनीकी कार्य, कृषि की नई विधियां, हस्तशिल्प और सेवा क्षेत्र से जुड़े कौशल युवाओं को आत्मनिर्भर बना सकते हैं। साथ ही युवाओं को समय का सदुपयोग करना चाहिए और नशे तथा अन्य बुरी आदतों से दूर रहना चाहिए। अनुशासन और परिश्रम के बिना प्रतिभा भी अपना पूर्ण फल नहीं दे पाती।\n\nमहिलाओं की शिक्षा और भागीदारी समाज के संतुलित विकास के लिए अनिवार्य है। जब महिलाएं शिक्षित होती हैं तो पूरे परिवार का स्वास्थ्य, बच्चों की शिक्षा और घर की आर्थिक स्थिति में सुधार होता है। महिलाओं को अपने निर्णय स्वयं लेने का अवसर मिलना चाहिए और उन्हें सुरक्षा तथा सम्मान का वातावरण प्राप्त होना चाहिए। ग्रामीण क्षेत्रों में स्व सहायता समूहों के माध्यम से अनेक महिलाएं छोटा व्यवसाय चला रही हैं और परिवार की आय में योगदान दे रही हैं। समाज तभी आगे बढ़ सकता है जब उसके सभी वर्गों को समान अवसर प्राप्त हों और किसी के साथ केवल जन्म या लिंग के आधार पर भेदभाव न किया जाए।\n\nविज्ञान और तकनीक ने हमारे जीवन को अनेक प्रकार से सरल बनाया है। संचार के साधनों से दूर बैठे व्यक्ति से तुरंत संपर्क किया जा सकता है, किसान मौसम की जानकारी प्राप्त कर सकता है और विद्यार्थी घर बैठे अध्ययन सामग्री देख सकता है। मोबाइल फोन और इंटरनेट का अत्यधिक प्रयोग पढ़ाई, नींद और पारिवारिक संबंधों को प्रभावित कर सकता है। झूठी खबरों और भ्रामक संदेशों से भी सावधान रहने की आवश्यकता है। किसी सूचना को आगे बढ़ाने से पहले उसकी सत्यता की जांच कर लेनी चाहिए। तकनीक मनुष्य की सेवा के लिए है, मनुष्य को उसका दास नहीं बनना चाहिए।\n\nअंत में यह कहा जा सकता है कि एक अच्छे समाज का निर्माण केवल कानूनों और योजनाओं से नहीं होता, बल्कि नागरिकों के आचरण से होता है। यदि प्रत्येक व्यक्ति ईमानदारी से अपना कार्य करे, सार्वजनिक संपत्ति की रक्षा करे, दूसरों के अधिकारों का सम्मान करे और आवश्यकता पड़ने पर सहायता के लिए आगे आए तो समाज में विश्वास और सहयोग का वातावरण बनेगा। शिक्षा, स्वास्थ्य, पर्यावरण और नैतिक मूल्यों को साथ लेकर चलने वाला समाज ही स्थायी प्रगति कर सकता है और आने वाली पीढ़ियों के लिए एक बेहतर भविष्य का निर्माण कर सकता है।"
+  },
+  {
+    "id": "exam500-court-en-01",
+    "title": "Court Pattern 500 Shabd — Legal Matter (English)",
+    "category": "Court / Legal",
+    "exam": "Delhi HC PA / Allahabad HC",
+    "language": "en",
+    "wordCount": 508,
+    "voices": {
+      "female": {
+        "audio": "audio/exam500-court-en-01-female.mp3",
+        "baseWpm": 88.7,
+        "durationSec": 343.7
+      },
+      "male": {
+        "audio": "audio/exam500-court-en-01-male.mp3",
+        "baseWpm": 90.9,
+        "durationSec": 335.5
+      }
+    },
+    "text": "This appeal has been filed by the landowners against the award passed by the learned Reference Court, whereby their claim for enhancement of compensation was partly allowed. The land in question was acquired by the State for construction of a public road, and possession was taken after issuance of the requisite notification. The Collector had assessed compensation on the basis of average sale prices of the surrounding area, but the appellants contended that the assessment did not reflect the true market value of the land on the relevant date. It was submitted by learned counsel for the appellants that the acquired land was situated near a developed residential colony and had considerable potential for future development. He further argued that the sale instances relied upon by the Reference Court related to small and inferior parcels, whereas the land of the appellants was level, fertile, and accessible from the main road. According to him, the deduction applied towards development charges was excessive, and no compensation was granted for the trees, tube well, and boundary wall existing on the land at the time of acquisition. Learned counsel appearing for the State, on the other hand, submitted that compensation had been assessed fairly after considering all relevant factors. He contended that the appellants had failed to produce any comparable sale deed of the relevant period and that the enhancement already granted by the Reference Court was more than adequate. It was also argued that a reasonable deduction was necessary because the acquired land required substantial expenditure for levelling, laying of roads, and provision of basic amenities before it could be used for residential purposes. Having heard learned counsel for the parties and having examined the evidence on record, this Court finds that the location and potential of the acquired land were not given due weight by the courts below. The evidence clearly shows that residential houses, shops, and a school existed in the vicinity before the notification was issued. At the same time, the appellants cannot claim the price of a fully developed plot for agricultural land, and a moderate deduction towards development is therefore justified. This Court also notices that the appellants were deprived of their principal source of livelihood and were compelled to pursue prolonged litigation for securing just and fair compensation for the land acquired from them for a public purpose. In view of the above discussion, the market value of the acquired land is enhanced, and the appellants shall also be entitled to compensation for the trees and other structures proved on record. They shall further be entitled to solatium, additional amount, and interest in accordance with law from the date of taking possession until payment is made. The respondents are directed to calculate the enhanced amount and deposit the same before the executing court within a period of three months. The appeal is accordingly allowed in part, and the impugned award shall stand modified to the extent indicated above. There shall be no order as to costs in the facts and circumstances of the present case."
+  },
+  {
+    "id": "exam550-court-en-01",
+    "title": "Court Pattern 550 Shabd — Legal Matter (English)",
+    "category": "Court / Legal",
+    "exam": "Delhi HC SPA",
+    "language": "en",
+    "wordCount": 551,
+    "voices": {
+      "female": {
+        "audio": "audio/exam550-court-en-01-female.mp3",
+        "baseWpm": 92.8,
+        "durationSec": 356.1
+      },
+      "male": {
+        "audio": "audio/exam550-court-en-01-male.mp3",
+        "baseWpm": 91.4,
+        "durationSec": 361.6
+      }
+    },
+    "text": "This criminal appeal has been preferred by the appellant against the judgment of the learned trial court, whereby he was convicted for the offence of causing grievous hurt and sentenced to undergo rigorous imprisonment for a period of three years. The case of the prosecution, in brief, was that a dispute arose between the appellant and the complainant over the use of a common passage, and during the course of the quarrel the appellant allegedly struck the complainant with an iron rod. The complainant was taken to the hospital, where the medical officer recorded injuries on his arm and shoulder and opined that one of the injuries was grievous in nature. After completion of investigation, a charge sheet was filed, charges were framed, and the appellant pleaded not guilty and claimed trial. Learned counsel for the appellant submitted that the prosecution had failed to prove its case beyond reasonable doubt. He pointed out that the two independent witnesses cited in the charge sheet did not support the prosecution version and were declared hostile during trial. It was further argued that there were material contradictions between the statement of the complainant recorded by the police and his deposition before the court regarding the time, place, and manner of the occurrence. According to learned counsel, the alleged weapon was never recovered, the medical evidence did not clearly establish the nature of the injury, and the possibility of the complainant having suffered injury in a fall could not be ruled out. Learned counsel for the State, on the other hand, contended that the testimony of the complainant was consistent on all material aspects and was duly corroborated by the medical record. He submitted that minor variations in the statements of witnesses were natural after a lapse of time and did not affect the core of the prosecution case. It was also argued that the hostility of independent witnesses, who belonged to the same village as the appellant, could not by itself discredit the injured witness, whose presence at the spot was not in dispute. Having carefully examined the entire evidence, this Court is of the opinion that the prosecution version suffers from serious infirmities. The complainant changed his account on important particulars, the independent witnesses did not support the allegation, and no recovery was effected at the instance of the appellant. The medical opinion was also expressed in guarded language and did not conclusively connect the injury with the alleged weapon. In a criminal trial, suspicion, however strong, cannot take the place of proof, and where two views are reasonably possible, the view favourable to the accused must be adopted. It is a settled principle that the prosecution must stand on its own legs and cannot derive advantage from the weakness, if any, in the defence version of the accused. The benefit of doubt must therefore go to the appellant. Accordingly, the appeal is allowed, the judgment of conviction and the order of sentence passed by the trial court are set aside, and the appellant is acquitted of the charge framed against him. His bail bonds shall stand discharged, and the fine, if already deposited by him, shall be refunded in accordance with law. The trial court record be sent back forthwith along with a copy of this judgment for necessary compliance and information."
   }
 ];

@@ -1,4 +1,4 @@
-/* Dictation sets — existing 30 original dictations ke original groups.
+/* Dictation sets — 40 original dictations (30 practice + 10 exam-pattern lambe) ke original groups.
    Koi book/series naam ya bahari content nahi; sirf language, category
    aur lambai ke aadhar par practice sets bane hain. */
 (function (global) {
@@ -6,11 +6,43 @@
 
   var SETS = [
     {
+      id: "exam-800",
+      name: "Exam Pattern Set — 800 Shabd (SSC Grade D)",
+      short: "800",
+      languageLabel: "English + Hindi",
+      description: "80 WPM x 10 minute = 800 shabd. SSC Grade D, AIIMS aur DSSSB pattern ki poori lambi dictations.",
+      criteria: { ids: ["exam800-court-en-01", "exam800-office-en-01", "exam800-general-en-01", "exam800-general-hi-01"] }
+    },
+    {
+      id: "exam-1000",
+      name: "Grade C Set — 1000 Shabd",
+      short: "1000",
+      languageLabel: "English + Hindi",
+      description: "100 WPM x 10 minute = 1000 shabd. SSC Grade C aur AIIMS Personal Assistant pattern.",
+      criteria: { ids: ["exam1000-office-en-01", "exam1000-general-hi-01"] }
+    },
+    {
+      id: "exam-500",
+      name: "Court Set — 500 Shabd (Delhi HC Pattern)",
+      short: "500",
+      languageLabel: "English",
+      description: "Delhi High Court PA (500 shabd) aur SPA (550 shabd) pattern ki legal dictations.",
+      criteria: { ids: ["exam500-court-en-01", "exam550-court-en-01"] }
+    },
+    {
+      id: "exam-400",
+      name: "400 Shabd Set (Allahabad/DSSSB Pattern)",
+      short: "400",
+      languageLabel: "English + Hindi",
+      description: "80 WPM x 5 minute = 400 shabd. Allahabad HC Hindi aur DSSSB Grade D pattern.",
+      criteria: { ids: ["exam400-court-hi-01", "exam400-office-en-01"] }
+    },
+    {
       id: "free",
       name: "Free Practice Set",
       short: "FREE",
       languageLabel: "English + Hindi",
-      description: "Abhi saari 30 dictations bina login ke practice ke liye khuli hain.",
+      description: "Abhi saari 40 dictations bina login ke practice ke liye khuli hain.",
       criteria: {}
     },
     {
@@ -153,6 +185,7 @@
   function matches(set, dictation) {
     if (!set || !dictation) return false;
     var c = set.criteria || {};
+    if (c.ids && c.ids.indexOf(dictation.id) === -1) return false;
     if (c.language && dictation.language !== c.language) return false;
     if (c.category && dictation.category !== c.category) return false;
     var words = wordCount(dictation);
