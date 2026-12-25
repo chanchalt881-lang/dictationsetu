@@ -7,7 +7,19 @@ window.SITE = {
   tagline: "Steno Dictation Practice — SSC, High Court & Court Exams",
   email: "hello@example.com", // launch se pehle asli email daalna
   premiumMonthly: 99,
-  premiumYearly: 499
+  premiumYearly: 499,
+
+  /* Backend (login/premium) — launch tak BAND rakho.
+     Domain + Cloudflare deploy ke baad:
+       enabled: true,
+       apiBase: "https://api.dictationsetu.com",
+       googleClientId: "asli-client-id.apps.googleusercontent.com"
+     Tab tak GitHub Pages preview bilkul pehle jaisa chalega. */
+  backend: {
+    enabled: false,
+    apiBase: "https://api.dictationsetu.com", // PLACEHOLDER — deploy ke baad asli URL
+    googleClientId: "PLACEHOLDER_GOOGLE_CLIENT_ID.apps.googleusercontent.com"
+  }
 };
 
 /* Header/footer me brand naam bharna + title update */

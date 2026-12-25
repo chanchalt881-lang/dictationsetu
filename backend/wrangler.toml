@@ -1,0 +1,33 @@
+# ============================================================
+# DictationSetu API — Cloudflare Worker config.
+# PLACEHOLDERS deployment ke samay bharne hain (README.md dekho):
+#   - database_id  (wrangler d1 create ke baad milega)
+#   - SITE_ORIGIN  (asli domain, e.g. https://dictationsetu.com)
+#   - GOOGLE_CLIENT_ID / RAZORPAY_KEY_ID (vars me ya secret me)
+# Secrets KABHI yahan mat likho — `wrangler secret put` use karo:
+#   JWT_SECRET, RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET
+# ============================================================
+
+name = "dictationsetu-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Domain milne ke baad custom route (example — abhi band hai):
+# routes = [
+#   { pattern = "api.dictationsetu.com", custom_domain = true }
+# ]
+
+[vars]
+# TODO(launch): asli site origin daalo — CORS sirf isi ko allow karega
+SITE_ORIGIN = "https://dictationsetu.com"
+# TODO(launch): Google Cloud Console se banaya hua OAuth Client ID
+GOOGLE_CLIENT_ID = "PLACEHOLDER_GOOGLE_CLIENT_ID.apps.googleusercontent.com"
+# TODO(launch): Razorpay Key ID (test mode me rzp_test_..., live me rzp_live_...)
+RAZORPAY_KEY_ID = "rzp_test_PLACEHOLDER"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dictationsetu-db"
+# TODO(launch): `wrangler d1 create dictationsetu-db` ke output se asli id daalo
+database_id = "PLACEHOLDER_DATABASE_ID"
