@@ -52,9 +52,27 @@
 
     listEl.innerHTML = attempts.map(function (a) {
       var accCls = a.accuracy >= 95 ? "good" : (a.accuracy >= 85 ? "warn" : "bad");
+      if (a.type === "typing") {
+        return '<div class="history-item">' +
+          '<div class="history-main">' +
+            '<div class="t">' + esc(a.title || "Typing Test") +
+              '<span class="kind-tag">Typing Test</span></div>' +
+            '<div class="m">' + esc(fmtDate(a.ts)) +
+              " · " + (a.language === "hi" ? "Hindi" : "English") +
+              " · " + esc(a.durationMin) + " minute" +
+              " · Net: " + esc(a.netWpm) + " WPM" +
+              " · Gross: " + esc(a.grossWpm) + " WPM</div>" +
+            '<div class="m">Sahi akshar: ' + esc(a.correctChars) +
+              " · Galat akshar: " + esc(a.incorrectChars) +
+              " · Kul type: " + esc(a.typedChars) + "</div>" +
+          "</div>" +
+          '<div class="history-acc ' + accCls + '">' + esc(a.accuracy) + "%</div>" +
+          "</div>";
+      }
       return '<div class="history-item">' +
         '<div class="history-main">' +
-          '<div class="t">' + esc(a.title || a.dictationId || "Dictation") + "</div>" +
+          '<div class="t">' + esc(a.title || a.dictationId || "Dictation") +
+            '<span class="kind-tag">Dictation</span></div>' +
           '<div class="m">' + esc(fmtDate(a.ts)) +
             " · Awaaz: " + (a.voice === "male" ? "Purush" : "Mahila") +
             " · Speed: " + esc(a.speedWpm) + " WPM" +

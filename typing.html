@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Typing Test — English aur Hindi Typing Speed Test — DictationSetu</title>
+<meta name="description" content="Free English aur Hindi typing test: 1, 2 ya 5 minute me apni typing speed (WPM) aur accuracy naapo. SSC, court aur DSSSB steno students ke liye.">
+<link rel="canonical" href="https://chanchalt881-lang.github.io/dictationsetu/typing.html">
+<meta property="og:title" content="Typing Test — English aur Hindi Typing Speed Test — DictationSetu">
+<meta property="og:description" content="Free English aur Hindi typing test: 1, 2 ya 5 minute me apni typing speed (WPM) aur accuracy naapo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chanchalt881-lang.github.io/dictationsetu/typing.html">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span data-brand>DictationSetu</span></a>
+    <nav class="main">
+      <a href="index.html#exams">Exams</a>
+      <a href="library.html">Library</a>
+      <a href="typing.html">Typing Test</a>
+      <a href="guides.html">Guide</a>
+      <a href="history.html">Meri History</a>
+      <a href="index.html#pricing">Premium</a>
+      <a class="cta" href="practice.html">Practice</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="practice-head">
+    <h1>Typing Test</h1>
+    <p>Passage dekho aur neeche type karo. Timer pehla akshar type karte hi chalega, aur speed (WPM) aur accuracy saath-saath dikhti rahegi. English me har akshar sahi-galti rang se dikhega, Hindi me har shabd.</p>
+  </div>
+
+  <!-- Step 1: bhasha, samay, passage -->
+  <section class="panel">
+    <h2>1. Bhasha aur Samay Chuno</h2>
+    <div class="speed-row" id="typingLangRow" aria-label="Bhasha chuno">
+      <button type="button" class="speed-btn active" data-lang="en">English</button>
+      <button type="button" class="speed-btn" data-lang="hi">Hindi (हिंदी)</button>
+    </div>
+    <div class="speed-row" id="durationRow" aria-label="Samay chuno">
+      <button type="button" class="speed-btn" data-min="1">1 Minute</button>
+      <button type="button" class="speed-btn active" data-min="2">2 Minute</button>
+      <button type="button" class="speed-btn" data-min="5">5 Minute</button>
+    </div>
+    <h2 style="margin-top:18px;">Passage Chuno</h2>
+    <div class="dict-list" id="passageList"></div>
+  </section>
+
+  <!-- Step 2: type karo -->
+  <section class="panel">
+    <h2>2. Type Karo</h2>
+    <div class="timer-row">
+      <div class="timer" id="typingTimer">02:00</div>
+      <div class="word-count" id="liveStats">Type karna shuru karte hi timer chalega</div>
+    </div>
+    <div class="typing-passage" id="passageText" aria-label="Typing passage"></div>
+    <textarea class="transcription" id="typingInput" placeholder="Yahan type karo… Timer pehle akshar se shuru hoga." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" style="min-height:130px;margin-top:14px;"></textarea>
+    <p class="note" id="typingNote" style="margin-top:8px;"></p>
+    <div class="timer-row">
+      <button type="button" class="btn" id="finishBtn">Test Khatm Karo</button>
+      <button type="button" class="btn small secondary" id="restartBtn" style="color:var(--ink);border-color:var(--line);">Dobara Shuru Karo</button>
+    </div>
+  </section>
+
+  <!-- Result -->
+  <section class="panel hidden" id="typingResult">
+    <h2>Tumhara Result</h2>
+    <div class="result-stats" id="typingResultStats"></div>
+    <p class="note">Net WPM accuracy ke hisab se ghata kar nikali gayi asal speed hai — exam me yahi mayne rakhti hai. Result <a href="history.html">Meri History</a> me save ho gaya hai.</p>
+    <div class="timer-row">
+      <button type="button" class="btn small" id="nextPassageBtn">Agla Passage Try Karo</button>
+      <a class="btn small secondary" href="library.html" style="color:var(--ink);border-color:var(--line);">Dictation Practice Karo</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <div class="logo"><span data-brand>DictationSetu</span></div>
+      <p data-brand-tagline>Steno Dictation Practice</p>
+    </div>
+    <div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+    <p class="fine">© <span id="year"></span> <span data-brand>DictationSetu</span>. Saara matter original hai. Ye site kisi sarkari sanstha se judi hui nahi hai.</p>
+  </div>
+</footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/typing-data.js"></script>
+<script src="assets/history.js"></script>
+<script src="assets/typing.js"></script>
+</body>
+</html>
