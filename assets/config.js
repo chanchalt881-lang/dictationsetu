@@ -16,8 +16,8 @@ window.SITE = {
        googleClientId: "asli-client-id.apps.googleusercontent.com"
      Tab tak GitHub Pages preview bilkul pehle jaisa chalega. */
   backend: {
-    enabled: false,
-    apiBase: "https://api.dictationsetu.com", // PLACEHOLDER — deploy ke baad asli URL
+    enabled: false, // Google Client ID milte hi true karna hai
+    apiBase: "https://dictationsetu-api.chanchalt881.workers.dev", // TEST deploy (25 Dec 2026); domain ke baad api.dictationsetu.com
     googleClientId: "PLACEHOLDER_GOOGLE_CLIENT_ID.apps.googleusercontent.com"
   }
 };
